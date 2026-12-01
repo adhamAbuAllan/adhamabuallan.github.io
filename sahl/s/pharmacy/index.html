@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>صيدلية ريحان · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لصيدلية، ليالي المناوبة، ابعت صورة الوصفة عالواتساب، التوصيل وأسعاره.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--navy:#14294D;--navy2:#1F3A6B;--ice:#EEF4FB;--card:#fff;--ink:#14213A;--mute:#5B6B85;--coral:#FF6B57;--mint:#9FE6CF;--moon:#FFD873;--line:#DCE5F1;--wa:#1FAF54}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ice);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.num{font-family:Inter,Plex,sans-serif;font-weight:800;letter-spacing:-.02em}
+.demo{background:var(--coral);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:7px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:22px 0}
+h2{font-size:23px;line-height:1.3;font-weight:700}
+h2 em{font-style:normal;color:var(--coral)}
+.sub{color:var(--mute);font-size:14.5px;margin-top:2px}
+
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;line-height:1.15;color:var(--navy)}
+.logo small{display:block;font-size:11.5px;font-weight:500;color:var(--mute)}
+.mark{width:40px;height:40px;border-radius:50%;background:var(--navy);position:relative}
+.mark:before,.mark:after{content:"";position:absolute;background:var(--mint);border-radius:3px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.mark:before{width:20px;height:7px}.mark:after{width:7px;height:20px}
+.top .ask{background:var(--wa);color:#fff;font-size:14px;font-weight:700;padding:8px 15px;border-radius:999px}
+
+.hero{background:linear-gradient(165deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:22px 0 28px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:70px;height:70px;border-radius:50%;left:-6px;top:8px;box-shadow:16px -6px 0 0 var(--moon);opacity:.85}
+.hero .wrap{position:relative}
+.live{display:inline-flex;align-items:center;gap:8px;background:rgba(159,230,207,.14);color:var(--mint);font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(159,230,207,.25)}
+.hero h1{font-size:30px;line-height:1.3;margin:12px 0 10px;font-weight:700;max-width:290px}
+.hero h1 em{font-style:normal;color:var(--moon)}
+.hero p{color:#C9D6EC;font-size:15.5px}
+.hcta{display:flex;gap:10px;margin-top:18px}
+.hcta a{flex:1;text-align:center;font-weight:700;font-size:15px;padding:12px 8px;border-radius:14px}
+.hcta .g{background:var(--wa);color:#fff}
+.hcta .o{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22)}
+
+.duty{background:var(--card);border-radius:20px;padding:16px;margin-top:14px;border:1px solid var(--line)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.d{text-align:center;border-radius:12px;padding:8px 0 7px;background:var(--ice);font-size:12px;font-weight:600;color:var(--mute)}
+.d b{display:block;font-family:Inter,Plex;font-size:17px;color:var(--ink)}
+.d.on{background:var(--navy);color:var(--moon)}
+.d.on b{color:#fff}
+.legend{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--mute)}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--navy);margin-left:6px;vertical-align:-1px}
+
+.steps{display:grid;gap:10px;margin-top:14px}
+.st{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:13px 14px}
+.st .n{flex:0 0 38px;height:38px;border-radius:12px;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-family:Inter;font-weight:800;font-size:17px}
+.st b{display:block;font-size:16px}
+.st small{color:var(--mute);font-size:13.5px}
+
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.p{background:var(--card);border-radius:18px;padding:13px;border:1px solid var(--line);position:relative}
+.p b{display:block;font-size:15px;line-height:1.35}
+.p small{display:block;color:var(--mute);font-size:12.5px;margin:2px 0 8px}
+.p .num{font-size:21px;color:var(--navy)}
+.p .num i{font-family:Plex;font-style:normal;font-size:13px;font-weight:600;color:var(--mute)}
+.p.free{background:var(--navy);color:#fff;border-color:var(--navy)}
+.p.free small{color:#AFC0DD}.p.free .num{color:var(--mint)}
+
+.zones{background:var(--card);border-radius:20px;border:1px solid var(--line);margin-top:14px;overflow:hidden}
+.z{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px dashed var(--line);font-size:15px}
+.z:last-child{border-bottom:0;background:#FFF1EE;color:#B23B2A;font-weight:700}
+.z .num{font-size:17px}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.gal div{aspect-ratio:1;border-radius:16px;position:relative;overflow:hidden}
+.g1{background:linear-gradient(#fff 0 0) 12% 30%/76% 6px no-repeat,linear-gradient(#fff 0 0) 12% 70%/76% 6px no-repeat,linear-gradient(160deg,#2B4E86,#14294D)}
+.g1:before{content:"";position:absolute;left:18%;top:12%;width:14px;height:22px;border-radius:4px;background:var(--coral);box-shadow:20px 0 0 var(--mint),40px 0 0 var(--moon),0 40px 0 var(--mint),20px 40px 0 var(--moon),40px 40px 0 var(--coral)}
+.g2{background:radial-gradient(circle at 50% 55%,var(--mint) 0 30%,transparent 31%),linear-gradient(140deg,#DFF7EF,#BDEBDB)}
+.g2:before{content:"";position:absolute;width:54%;height:20%;left:23%;top:45%;border-radius:20px;background:linear-gradient(90deg,#fff 50%,var(--coral) 50%);transform:rotate(-30deg)}
+.g3{background:linear-gradient(200deg,#FFE7A3,#FFD873)}
+.g3:before{content:"";position:absolute;width:40%;height:56%;left:30%;top:24%;border-radius:10px 10px 14px 14px;background:#fff;box-shadow:inset 0 14px 0 var(--navy)}
+.g4{background:linear-gradient(160deg,#FFD9D2,#FF9C8C)}
+.g4:before{content:"";position:absolute;width:30%;height:30%;left:35%;top:35%;background:#fff;clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%)}
+.g5{background:repeating-linear-gradient(90deg,#E6EEF9 0 14px,#fff 14px 28px)}
+.g5:before{content:"";position:absolute;inset:26% 18%;border-radius:12px;background:var(--navy);box-shadow:inset 0 0 0 6px #2B4E86}
+.g6{background:linear-gradient(150deg,#1F3A6B,#0E1E3A)}
+.g6:before{content:"";position:absolute;width:34px;height:34px;border-radius:50%;right:22%;top:20%;box-shadow:-9px 5px 0 0 var(--moon)}
+.g6:after{content:"";position:absolute;left:14%;right:14%;bottom:16%;height:30%;border-radius:8px 8px 0 0;background:#2B4E86;box-shadow:inset 0 8px 0 var(--mint)}
+
+.info{background:var(--card);border-radius:20px;border:1px solid var(--line);margin-top:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
+.row:last-child{border-bottom:0}
+.row span:first-child{font-weight:700}
+.row span:last-child{color:var(--mute);text-align:left}
+
+.final{background:var(--navy);color:#fff;text-align:center;padding:30px 0 34px;margin-top:10px}
+.final h2 em{color:var(--moon)}
+.final p{color:#C9D6EC;font-size:15px;margin:8px 0 18px}
+.bigwa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;font-size:19px;font-weight:700;padding:17px;border-radius:18px;box-shadow:0 10px 24px rgba(31,175,84,.35)}
+.bigwa svg{width:26px;height:26px}
+footer{text-align:center;color:#8E9BB3;font-size:12.5px;padding:14px;background:var(--navy);border-top:1px solid #24406E}
+</style>
+</head>
+<body>
+<div class="demo">مثال من سهل · صفحة تجريبية</div>
+<header class="top" data-sticky>
+  <div class="wrap">
+    <div class="logo"><span class="mark"></span><span>صيدلية ريحان<small>طولكرم، شارع نابلس</small></span></div>
+    <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P34">اسأل الصيدلي</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="live"><i></i>مناوبين الليلة لـ 8 الصبح</span>
+    <h1>إنت بالبيت، و<em>الصيدلي</em> عالواتساب</h1>
+    <p>ابعت صورة الوصفة، منحكيلك إذا الدوا موجود وقديش سعره، ومنوصلك لباب البيت.</p>
+    <div class="hcta"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P34">ابعت الوصفة</a><a class="o" href="#duty">ليالي المناوبة</a></div>
+  </div>
+</section>
+
+<section id="duty">
+  <div class="wrap">
+    <h2>ليالي <em>المناوبة</em> هالأسبوع</h2>
+    <p class="sub">بالليالي المعلّمة الصيدلية فاتحة طول الليل</p>
+    <div class="duty">
+      <div class="days">
+        <div class="d">سبت<b>28</b></div>
+        <div class="d on">أحد<b>29</b></div>
+        <div class="d">اثنين<b>30</b></div>
+        <div class="d on">ثلاثاء<b>1</b></div>
+        <div class="d">أربعاء<b>2</b></div>
+        <div class="d">خميس<b>3</b></div>
+        <div class="d on">جمعة<b>4</b></div>
+      </div>
+      <div class="legend"><span>مناوبة من 9 المسا لـ 8 الصبح</span><b>3 ليالي</b></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>الوصفة <em>بـ 3 خطوات</em></h2>
+    <div class="steps">
+      <div class="st"><span class="n">1</span><div><b>صوّر الوصفة</b><small>أو اكتب اسم الدوا اللي بدك إياه</small></div></div>
+      <div class="st"><span class="n">2</span><div><b>الصيدلي برد عليك</b><small>موجود ولا لأ، وقديش السعر، وشو البديل</small></div></div>
+      <div class="st"><span class="n">3</span><div><b>استلم أو منوصلك</b><small>جاهز عالكاونتر أو لباب البيت</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>خدمات <em>وأسعار</em></h2>
+    <p class="sub">أمثلة من الرفوف، والسعر الحالي بتسأل عنه عالواتساب</p>
+    <div class="prices">
+      <div class="p free"><b>فحص ضغط</b><small>بالصيدلية، 5 دقايق</small><span class="num">مجاني</span></div>
+      <div class="p"><b>فحص سكر</b><small>نتيجة فورية</small><span class="num"><bdi dir="ltr">10</bdi> <i>شيكل</i></span></div>
+      <div class="p"><b>واقي شمس</b><small><bdi dir="ltr">SPF 50</bdi>، علبة 50 مل</small><span class="num"><bdi dir="ltr">65</bdi> <i>شيكل</i></span></div>
+      <div class="p"><b>فيتامين C فوّار</b><small>20 قرص</small><span class="num"><bdi dir="ltr">35</bdi> <i>شيكل</i></span></div>
+      <div class="p"><b>حفاضات أطفال</b><small>كرتونة كبيرة</small><span class="num"><bdi dir="ltr">89</bdi> <i>شيكل</i></span></div>
+      <div class="p"><b>جهاز ضغط ديجيتال</b><small>كفالة سنة</small><span class="num"><bdi dir="ltr">180</bdi> <i>شيكل</i></span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>التوصيل <em>لوين وقديش</em></h2>
+    <div class="zones">
+      <div class="z"><span>وسط البلد</span><span class="num"><bdi dir="ltr">10</bdi> ₪</span></div>
+      <div class="z"><span>الأحياء القريبة</span><span class="num"><bdi dir="ltr">15</bdi> ₪</span></div>
+      <div class="z"><span>القرى المجاورة</span><span class="num"><bdi dir="ltr">25</bdi> ₪</span></div>
+      <div class="z"><span>طلب فوق 150 شيكل</span><span>توصيل مجاني</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>جوا <em>الصيدلية</em></h2>
+    <p class="sub">رفوف مرتبة، ركن للأطفال، وركن للعناية بالبشرة</p>
+    <div class="gal"><div class="g1"></div><div class="g2"></div><div class="g3"></div><div class="g4"></div><div class="g5"></div><div class="g6"></div></div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>الدوام <em>والمكان</em></h2>
+    <div class="info">
+      <div class="row"><span>كل يوم</span><span>من 8 الصبح لـ 11 بالليل</span></div>
+      <div class="row"><span>ليالي المناوبة</span><span>فاتحين طول الليل</span></div>
+      <div class="row"><span>المكان</span><span>طولكرم، شارع نابلس</span></div>
+      <div class="row"><span>التوصيل</span><span>من 9 الصبح لـ 10 بالليل</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>الدوا <em>موجود؟</em> اسألنا قبل ما تطلع</h2>
+    <p>ابعت صورة الوصفة، والصيدلي برد عليك</p>
+    <a class="bigwa" href="https://adhamabuallan.github.io/sahl/wa/?c=P34"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>ابعت الوصفة عالواتساب</a>
+  </div>
+</section>
+<footer>مثال من سهل · صفحة تجريبية لصيدلية غير حقيقية</footer>
+</body>
+</html>
