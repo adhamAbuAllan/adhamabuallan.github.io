@@ -168,7 +168,9 @@
    "key": "optics",
    "ar": "محل نظارات",
    "brief": "optics shop: frames catalogue, eye test booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-02",
+   "code": "P35"
   },
   {
    "key": "physio",
