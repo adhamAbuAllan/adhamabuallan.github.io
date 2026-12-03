@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مركز مرونة للعلاج الطبيعي · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمركز علاج طبيعي، وين الوجع وكم جلسة بتحتاج، أسعار الجلسات، زيارات بيتية ومواعيد فاضية.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--bg:#F3F2FA;--card:#FFFFFF;--ink:#1C1A36;--indigo:#33287F;--indigo2:#4A3DB0;--coral:#FF7A59;--coral2:#FFD9CC;--mint:#BDEBDC;--mint2:#2E9C7A;--mute:#6B6886;--line:#E2DFF0;--wa:#1FAF54}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.num{font-family:Inter,Plex,sans-serif;font-weight:800;letter-spacing:-.02em}
+.demo{background:var(--coral);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:7px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:22px 0}
+h2{font-size:23px;line-height:1.3;font-weight:700;color:var(--indigo)}
+h2 em{font-style:normal;color:var(--coral)}
+.sub{color:var(--mute);font-size:14.5px;margin-top:2px}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18.5px;line-height:1.15;color:var(--indigo)}
+.logo small{display:block;font-size:11.5px;font-weight:500;color:var(--mute)}
+.mark{width:42px;height:42px;border-radius:50%;background:var(--indigo);position:relative;overflow:hidden}
+.mark:before{content:"";position:absolute;inset:9px 12px;border:3px solid var(--mint);border-radius:50% 50% 0 0;border-bottom:0;transform:rotate(-20deg)}
+.mark:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--coral);top:10px;left:10px}
+.top .ask{background:var(--wa);color:#fff;font-size:14px;font-weight:700;padding:8px 15px;border-radius:999px}
+
+.hero{background:linear-gradient(160deg,var(--indigo) 0%,var(--indigo2) 100%);color:#fff;padding:24px 0 26px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;background:rgba(189,235,220,.16);color:var(--mint);font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:29px;line-height:1.3;margin:12px 0 10px;font-weight:700;max-width:78%}
+.hero h1 em{font-style:normal;color:var(--coral2)}
+.hero p{color:#D8D4F5;font-size:15.5px;max-width:80%}
+.hcta{display:flex;gap:10px;margin-top:18px}
+.hcta a{flex:1;text-align:center;font-weight:700;font-size:15px;padding:12px 10px;border-radius:14px}
+.hcta .g{background:var(--wa);color:#fff}
+.hcta .o{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.spine{position:absolute;left:18px;top:26px;width:54px;display:flex;flex-direction:column;align-items:center;gap:5px;z-index:0}
+.spine i{display:block;height:15px;border-radius:7px;background:rgba(255,255,255,.18)}
+.spine i:nth-child(odd){background:rgba(189,235,220,.35)}
+.spine i.hot{background:var(--coral);box-shadow:0 0 0 6px rgba(255,122,89,.25)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 6px;text-align:center;font-size:12.5px;color:#D8D4F5}
+.stats b{display:block;color:#fff;font-size:17px}
+
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:13px 13px 12px;position:relative}
+.p .ic{width:44px;height:44px;border-radius:14px;background:var(--coral2);position:relative;margin-bottom:8px}
+.p .ic:before,.p .ic:after{content:"";position:absolute;background:var(--coral);border-radius:6px}
+.back .ic:before{width:8px;height:30px;top:7px;left:18px}
+.back .ic:after{width:22px;height:5px;top:19px;left:11px;opacity:.5}
+.knee .ic:before{width:8px;height:18px;top:5px;left:15px;transform:rotate(-15deg)}
+.knee .ic:after{width:8px;height:18px;top:21px;left:20px;transform:rotate(15deg)}
+.shoulder .ic:before{width:26px;height:8px;top:12px;left:9px;border-radius:8px 8px 2px 2px}
+.shoulder .ic:after{width:8px;height:20px;top:17px;left:27px}
+.surg .ic:before{width:26px;height:8px;top:18px;left:9px}
+.surg .ic:after{width:8px;height:26px;top:9px;left:18px}
+.p h3{font-size:16.5px;line-height:1.3}
+.p small{display:block;color:var(--mute);font-size:12.5px;line-height:1.5;margin-top:2px}
+.p .s{display:inline-block;margin-top:8px;background:var(--mint);color:#11523F;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px}
+
+.prices{background:var(--card);border-radius:20px;border:1px solid var(--line);margin-top:14px;overflow:hidden}
+.pr{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
+.pr:last-child{border-bottom:0}
+.pr small{display:block;font-size:12.5px;color:var(--mute);font-weight:500}
+.pr .num{font-size:19px;color:var(--indigo);white-space:nowrap}
+.pr.best{background:linear-gradient(90deg,#FFF1EC,#fff)}
+.pr .badge{display:inline-block;background:var(--coral);color:#fff;font-size:11px;padding:1px 8px;border-radius:999px;margin-inline-start:6px;vertical-align:2px}
+
+.week{background:var(--ink);color:#fff;border-radius:22px;padding:18px 16px;margin-top:4px}
+.week h3{font-size:19px}
+.week p{color:#B9B5D6;font-size:14px}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}
+.d{background:rgba(255,255,255,.07);border-radius:12px;padding:8px 4px;text-align:center;font-size:12.5px;color:#B9B5D6}
+.d b{display:block;color:#fff;font-size:14px}
+.d .t{display:block;margin-top:5px;font-family:Inter,sans-serif;font-weight:600;font-size:12.5px;border-radius:7px;padding:2px 0}
+.d .t.on{background:var(--mint);color:#11523F}
+.d .t.off{background:rgba(255,255,255,.08);color:#77739A;text-decoration:line-through}
+.lg{display:flex;gap:14px;margin-top:12px;font-size:12.5px;color:#B9B5D6}
+.lg span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--mint);margin-inline-end:6px}
+.lg span+span:before{background:#4A4768}
+
+.home{display:flex;gap:12px;align-items:center;background:var(--mint);border-radius:20px;padding:16px;margin-top:4px}
+.home .hs{width:64px;height:64px;flex:none;position:relative}
+.home .hs:before{content:"";position:absolute;left:8px;right:8px;bottom:4px;height:34px;background:#fff;border-radius:4px}
+.home .hs:after{content:"";position:absolute;left:4px;top:6px;border:28px solid transparent;border-bottom:22px solid var(--indigo);border-top:0}
+.home h3{font-size:17px;color:#11523F}
+.home p{font-size:13.5px;color:#235E4D}
+.areas{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.areas span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:600}
+.areas span.x{background:var(--coral2);border-color:var(--coral2)}
+
+.room{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:96px 96px;gap:10px;margin-top:14px}
+.room div{border-radius:18px;position:relative;overflow:hidden}
+.bed{grid-row:span 2;background:linear-gradient(180deg,#E6E3F7,#CFC9F0)}
+.bed:before{content:"";position:absolute;left:16px;right:16px;bottom:58px;height:20px;border-radius:10px;background:var(--indigo)}
+.bed:after{content:"";position:absolute;left:30px;right:30px;bottom:24px;height:34px;border-left:8px solid var(--indigo2);border-right:8px solid var(--indigo2)}
+.bed i{position:absolute;right:22px;bottom:78px;width:44px;height:14px;border-radius:8px;background:#fff}
+.ball{background:var(--coral2)}
+.ball:before{content:"";position:absolute;width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFB39E,var(--coral));left:50%;top:50%;transform:translate(-50%,-44%)}
+.bells{background:var(--mint)}
+.bells:before,.bells:after{content:"";position:absolute;height:12px;width:62px;border-radius:6px;background:var(--ink);left:50%;transform:translateX(-50%)}
+.bells:before{top:32px;box-shadow:-30px 0 0 -1px var(--mint2),30px 0 0 -1px var(--mint2)}
+.bells:after{top:58px;box-shadow:-30px 0 0 -1px var(--coral),30px 0 0 -1px var(--coral)}
+
+.info{background:var(--card);border-radius:20px;border:1px solid var(--line);margin-top:14px}
+.in{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
+.in:last-child{border-bottom:0}
+.in span{color:var(--mute)}
+
+.cta{background:linear-gradient(160deg,var(--indigo),var(--indigo2));color:#fff;border-radius:24px;padding:22px 18px;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#D8D4F5;font-size:14.5px;margin:6px 0 16px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;font-size:18px;font-weight:700;padding:16px;border-radius:16px;box-shadow:0 10px 24px rgba(31,175,84,.35)}
+.big i{width:22px;height:22px;border-radius:50%;border:3px solid #fff;position:relative}
+.big i:after{content:"";position:absolute;width:7px;height:7px;background:#fff;left:-3px;bottom:-3px;transform:rotate(45deg)}
+footer{text-align:center;color:var(--mute);font-size:12.5px;padding:18px 0 26px}
+</style>
+</head>
+<body>
+<div class="demo">مثال من سهل · صفحة تجريبية</div>
+<header class="top" data-sticky>
+  <div class="wrap">
+    <div class="logo"><span class="mark"></span><span>مركز مرونة<small>علاج طبيعي · نابلس، رفيديا</small></span></div>
+    <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P36">احجز جلسة</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="spine"><i style="width:22px"></i><i style="width:26px"></i><i style="width:30px"></i><i style="width:34px"></i><i class="hot" style="width:38px"></i><i style="width:40px"></i><i style="width:42px"></i><i style="width:38px"></i></div>
+  <div class="wrap">
+    <span class="tag">تقييم أول بسعر رمزي</span>
+    <h1>احكيلنا وين <em>الوجع</em>، ومنقلك كم جلسة بتحتاج</h1>
+    <p>شوف أسعار الجلسات والمواعيد الفاضية هسا، واحجز برسالة وحدة بدون ما تستنى حدا يرد.</p>
+    <div class="hcta"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P36">احجز جلسة</a><a class="o" href="#pain">وين الوجع؟</a></div>
+    <div class="stats"><div><b class="num">45</b>دقيقة الجلسة</div><div><b>زيارات</b>للبيت</div><div><b>معالجة</b>للنسوان</div></div>
+  </div>
+</section>
+
+<section id="pain">
+  <div class="wrap">
+    <h2>وين <em>الوجع</em>؟</h2>
+    <p class="sub">عدد الجلسات تقريبي، والمعالج بحدده بعد التقييم</p>
+    <div class="pains">
+      <div class="p back"><div class="ic"></div><h3>ظهر ورقبة</h3><small>ديسك، شد عضلي، قعدة طويلة</small><span class="s">6 لـ 10 جلسات</span></div>
+      <div class="p knee"><div class="ic"></div><h3>ركبة</h3><small>خشونة، رباط صليبي، وجع درج</small><span class="s">8 لـ 12 جلسة</span></div>
+      <div class="p shoulder"><div class="ic"></div><h3>كتف</h3><small>كتف متجمد، وجع لما ترفع إيدك</small><span class="s">8 لـ 10 جلسات</span></div>
+      <div class="p surg"><div class="ic"></div><h3>بعد عملية</h3><small>تأهيل بعد كسر أو تبديل مفصل</small><span class="s">10 لـ 15 جلسة</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>الأسعار <em>بوضوح</em></h2>
+    <div class="prices">
+      <div class="pr"><span>تقييم أول<small>فحص الحركة وخطة علاج</small></span><span class="num"><bdi dir="ltr">60</bdi> ₪</span></div>
+      <div class="pr"><span>جلسة بالمركز<small>45 دقيقة مع المعالج</small></span><span class="num"><bdi dir="ltr">120</bdi> ₪</span></div>
+      <div class="pr best"><span>باقة 10 جلسات<span class="badge">الأوفر</span><small>بتطلع الجلسة بـ 100 شيكل</small></span><span class="num"><bdi dir="ltr">1000</bdi> ₪</span></div>
+      <div class="pr"><span>جلسة بالبيت<small>المعالج بيجي لعندك مع الأجهزة</small></span><span class="num"><bdi dir="ltr">180</bdi> ₪</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <div class="week">
+      <h3>مواعيد فاضية هالأسبوع</h3>
+      <p>اختار وقت وابعتلنا، ومنثبتلك الجلسة.</p>
+      <div class="days">
+        <div class="d"><b>السبت</b><span class="t off">9:00</span><span class="t on">12:00</span></div>
+        <div class="d"><b>الأحد</b><span class="t on">10:00</span><span class="t off">4:00</span></div>
+        <div class="d"><b>الإثنين</b><span class="t off">9:00</span><span class="t off">1:00</span></div>
+        <div class="d"><b>الثلاثاء</b><span class="t on">11:00</span><span class="t on">5:00</span></div>
+      </div>
+      <div class="lg"><span>فاضي</span><span>محجوز</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <div class="home">
+      <div class="hs"></div>
+      <div><h3>ما بتقدر تطلع من البيت؟</h3><p>لكبار السن وبعد العمليات، المعالج بيجي لعندك.</p></div>
+    </div>
+    <div class="areas"><span>نابلس</span><span>رفيديا</span><span>بيتا</span><span>عصيرة</span><span>زواتا</span><span class="x">قرى تانية: +30 ₪</span></div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>جوا <em>المركز</em></h2>
+    <div class="room"><div class="bed"><i></i></div><div class="ball"></div><div class="bells"></div></div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <h2>الدوام</h2>
+    <div class="info">
+      <div class="in"><b>السبت للخميس</b><span>من 8 الصبح لـ 7 المسا</span></div>
+      <div class="in"><b>الجمعة</b><span>مسكّر</span></div>
+      <div class="in"><b>زيارات البيت</b><span>بموعد مسبق</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <div class="cta">
+      <h2>بدك تبلش علاجك؟</h2>
+      <p>احكيلنا وين الوجع ووقت بناسبك، ومنرد عليك بموعد.</p>
+      <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P36"><i></i>احكي معنا عالواتساب</a>
+    </div>
+  </div>
+</section>
+<footer>مركز مرونة، اسم تجريبي · مثال من سهل</footer>
+</body>
+</html>

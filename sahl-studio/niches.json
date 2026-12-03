@@ -176,7 +176,9 @@
    "key": "physio",
    "ar": "علاج طبيعي",
    "brief": "physiotherapy centre: sessions, home visits, booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-03",
+   "code": "P36"
   },
   {
    "key": "vet",
