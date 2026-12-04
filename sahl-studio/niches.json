@@ -184,7 +184,9 @@
    "key": "vet",
    "ar": "عيادة بيطرية",
    "brief": "vet clinic: services, vaccinations, booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-04",
+   "code": "P37"
   },
   {
    "key": "petshop",

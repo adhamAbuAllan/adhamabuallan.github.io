@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>عيادة رفيق البيطرية · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لعيادة بيطرية، جدول تطعيمات القطط والكلاب، أسعار الكشف والخدمات، طوارئ ومواعيد.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--bg:#FFF8EC;--card:#FFFFFF;--ink:#16302E;--teal:#0F6E68;--teal2:#14958C;--sun:#FFC23D;--sun2:#FFE7A8;--rose:#F2836B;--mute:#5E716F;--line:#F0E4CC;--wa:#1FAF54}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.num{font-family:Inter,Plex,sans-serif;font-weight:800;letter-spacing:-.01em}
+.demo{background:var(--ink);color:var(--sun);font-size:13px;font-weight:700;text-align:center;padding:7px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:22px 0}
+h2{font-size:23px;line-height:1.3;font-weight:700;color:var(--teal)}
+h2 em{font-style:normal;background:linear-gradient(transparent 60%,var(--sun2) 60%)}
+.sub{color:var(--mute);font-size:14.5px;margin-top:2px}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(255,248,236,.97);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18.5px;line-height:1.15;color:var(--teal)}
+.logo small{display:block;font-size:11.5px;font-weight:500;color:var(--mute)}
+.paw{width:42px;height:42px;border-radius:14px;background:var(--teal);position:relative}
+.paw i{position:absolute;background:var(--sun);border-radius:50%}
+.paw i:nth-child(1){width:16px;height:13px;left:13px;top:20px;border-radius:50% 50% 45% 45%}
+.paw i:nth-child(2){width:7px;height:8px;left:8px;top:13px}
+.paw i:nth-child(3){width:7px;height:8px;left:14px;top:8px}
+.paw i:nth-child(4){width:7px;height:8px;left:21px;top:8px}
+.paw i:nth-child(5){width:7px;height:8px;left:27px;top:13px}
+.top .ask{background:var(--wa);color:#fff;font-size:14px;font-weight:700;padding:8px 15px;border-radius:999px}
+
+.hero{background:var(--teal);color:#fff;padding:26px 0 28px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--teal2);left:-90px;top:-70px}
+.hero:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--sun);left:22px;bottom:-60px;opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;background:var(--sun);color:var(--ink);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:30px;line-height:1.3;margin:12px 0 10px;font-weight:700;max-width:86%}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{color:#D6F0EC;font-size:15.5px;max-width:84%}
+.hcta{display:flex;gap:10px;margin-top:18px}
+.hcta a{flex:1;text-align:center;font-weight:700;font-size:15px;padding:12px 10px;border-radius:14px}
+.hcta .hg{background:var(--wa);color:#fff}
+.hcta .ho{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}
+.chips{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.chips span{background:rgba(255,255,255,.12);border-radius:10px;padding:5px 10px;font-size:13px;color:#E6F6F3}
+
+.pick{display:flex;gap:8px;margin-top:14px}
+.pick b{flex:1;text-align:center;padding:10px;border-radius:14px;font-size:15px;border:2px solid var(--line);background:var(--card);color:var(--mute)}
+.pick b.on{border-color:var(--teal);background:var(--teal);color:#fff}
+.vax{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 14px}
+.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.age{min-width:70px;text-align:center;background:var(--sun2);border-radius:12px;padding:5px 6px;font-size:13px;font-weight:700;color:var(--ink)}
+.row .what{flex:1;font-size:15px;font-weight:600}
+.row .what small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.row .pr{font-size:16px;color:var(--teal)}
+.row.next .age{background:var(--rose);color:#fff}
+.remind{margin-top:12px;background:var(--ink);color:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;font-size:14.5px}
+.bell{width:40px;height:40px;flex:none;border-radius:50%;background:var(--sun);position:relative}
+.bell:before{content:"";position:absolute;width:16px;height:15px;left:12px;top:9px;background:var(--ink);border-radius:8px 8px 3px 3px}
+.bell:after{content:"";position:absolute;width:6px;height:6px;left:17px;top:26px;background:var(--ink);border-radius:50%}
+
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:13px}
+.s .ic{display:block;width:40px;height:40px;border-radius:12px;margin-bottom:8px;position:relative;overflow:hidden}
+.c1 .ic{background:#D7F1EE}.c1 .ic:before{content:"";position:absolute;width:22px;height:22px;border:4px solid var(--teal);border-radius:50%;left:9px;top:9px}
+.c2 .ic{background:var(--sun2)}.c2 .ic:before{content:"";position:absolute;width:24px;height:7px;background:var(--rose);border-radius:4px;left:8px;top:16px;transform:rotate(-40deg)}
+.c3 .ic{background:#FCE1DA}.c3 .ic:before{content:"";position:absolute;width:20px;height:20px;background:var(--rose);border-radius:50% 50% 50% 0;left:10px;top:9px;transform:rotate(-45deg)}
+.c4 .ic{background:#D7F1EE}.c4 .ic:before{content:"";position:absolute;width:8px;height:24px;background:var(--teal);left:16px;top:8px;border-radius:3px}.c4 .ic:after{content:"";position:absolute;width:24px;height:8px;background:var(--teal);left:8px;top:16px;border-radius:3px}
+.c5 .ic{background:var(--sun2)}.c5 .ic:before{content:"";position:absolute;width:18px;height:22px;background:#fff;border:3px solid var(--teal);border-radius:9px 9px 6px 6px;left:11px;top:8px}
+.c6 .ic{background:#FCE1DA}.c6 .ic:before{content:"";position:absolute;width:26px;height:4px;background:var(--ink);left:7px;top:14px;border-radius:2px;box-shadow:0 8px 0 var(--ink)}
+.s h3{font-size:15.5px;font-weight:700}
+.s p{font-size:12.5px;color:var(--mute);line-height:1.45}
+.s .num{display:block;margin-top:6px;color:var(--teal);font-size:18px}
+.s .num small{font-family:Plex;font-weight:500;font-size:12px;color:var(--mute)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.g{height:104px;border-radius:16px;position:relative;overflow:hidden}
+.g1{background:linear-gradient(150deg,var(--sun) 0%,#FFB020 100%)}
+.g1:before{content:"";position:absolute;width:56px;height:46px;background:var(--ink);border-radius:50% 50% 45% 45%;left:22px;top:38px}
+.g1:after{content:"";position:absolute;left:24px;top:24px;border:12px solid transparent;border-bottom:20px solid var(--ink);border-top:0;box-shadow:none;width:0}
+.g1 i{position:absolute;left:52px;top:24px;border:12px solid transparent;border-bottom:20px solid var(--ink);border-top:0}
+.g2{background:linear-gradient(160deg,var(--teal2),var(--teal))}
+.g2 i{position:absolute;background:rgba(255,255,255,.85);border-radius:50%}
+.g2 i:nth-child(1){width:30px;height:24px;left:38px;top:52px}
+.g2 i:nth-child(2){width:12px;height:14px;left:30px;top:36px}
+.g2 i:nth-child(3){width:12px;height:14px;left:44px;top:28px}
+.g2 i:nth-child(4){width:12px;height:14px;left:58px;top:30px}
+.g2 i:nth-child(5){width:12px;height:14px;left:70px;top:40px}
+.g3{background:#FCE1DA}
+.g3:before{content:"";position:absolute;width:64px;height:20px;background:var(--rose);border-radius:10px;left:20px;top:42px}
+.g3:after{content:"";position:absolute;width:20px;height:20px;background:var(--rose);border-radius:50%;left:12px;top:34px;box-shadow:0 16px 0 var(--rose),62px 0 0 var(--rose),62px 16px 0 var(--rose)}
+.g4{background:var(--ink)}
+.g4:before{content:"";position:absolute;width:70px;height:70px;border:6px solid var(--sun);border-radius:50%;left:17px;top:17px}
+.g4:after{content:"";position:absolute;width:6px;height:26px;background:var(--sun);left:49px;top:30px;border-radius:3px;transform-origin:bottom;transform:rotate(40deg)}
+.g5{background:linear-gradient(140deg,#D7F1EE,#fff)}
+.g5:before{content:"";position:absolute;width:50px;height:62px;background:#fff;border:3px solid var(--teal);border-radius:10px;left:26px;top:22px}
+.g5:after{content:"";position:absolute;width:30px;height:4px;background:var(--teal);left:36px;top:40px;border-radius:2px;box-shadow:0 10px 0 var(--teal2),0 20px 0 var(--sun)}
+.g6{background:var(--sun2)}
+.g6:before{content:"";position:absolute;width:60px;height:34px;background:var(--teal);border-radius:17px;left:22px;top:38px;transform:rotate(-30deg)}
+.g6:after{content:"";position:absolute;width:30px;height:34px;background:#fff;border-radius:0 17px 17px 0;left:52px;top:38px;transform:rotate(-30deg);transform-origin:-0px 50%}
+
+.info{display:grid;gap:10px;margin-top:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.box h3{font-size:16px;color:var(--teal);margin-bottom:6px}
+.hr{display:flex;justify-content:space-between;font-size:14.5px;padding:3px 0}
+.hr span:last-child{font-family:Inter,Plex;font-weight:700}
+.emg{background:var(--rose);color:#fff;border:0}
+.emg h3{color:#fff}
+.emg p{font-size:14.5px}
+.area{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.area span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px}
+
+.cta{background:var(--teal);color:#fff;border-radius:24px;padding:22px 18px;text-align:center;margin:8px 0 6px;position:relative;overflow:hidden}
+.cta h2{color:#fff}
+.cta p{color:#D6F0EC;font-size:14.5px;margin:6px 0 16px}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;font-size:19px;font-weight:700;padding:16px;border-radius:18px;box-shadow:0 10px 24px rgba(31,175,84,.35)}
+.wa i{width:24px;height:24px;border-radius:50%;border:3px solid #fff;position:relative}
+.wa i:after{content:"";position:absolute;width:6px;height:6px;background:#fff;border-radius:50%;left:6px;top:6px}
+footer{text-align:center;color:var(--mute);font-size:12.5px;padding:14px 0 24px}
+</style>
+</head>
+<body>
+<div class="demo">مثال من سهل · صفحة تجريبية</div>
+<header class="top" data-sticky>
+ <div class="wrap">
+  <div class="logo"><span class="paw"><i></i><i></i><i></i><i></i><i></i></span><span>عيادة رفيق<small>بيطرية للقطط والكلاب</small></span></div>
+  <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P37">احجز</a>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <span class="tag">تطعيمات · كشف · طوارئ</span>
+  <h1>اعرف موعد <em>التطعيم الجاي</em> لقطتك قبل ما تتصل</h1>
+  <p>جدول التطعيمات حسب عمر القطة أو الكلب، والأسعار واضحة، وبتحجز برسالة وحدة.</p>
+  <div class="hcta"><a class="hg" href="https://adhamabuallan.github.io/sahl/wa/?c=P37">احجز عالواتساب</a><a class="ho" href="#vax">جدول التطعيم</a></div>
+  <div class="chips"><span>كشف <b class="num">80</b> ₪</span><span>زيارات للبيت</span><span>طوارئ بالليل</span></div>
+ </div>
+</section>
+
+<section id="vax">
+ <div class="wrap">
+  <h2>جدول <em>التطعيمات</em></h2>
+  <p class="sub">اختار نوع الحيوان وشوف شو بحتاج حسب عمره.</p>
+  <div class="pick"><b class="on">قطة</b><b>كلب</b></div>
+  <div class="vax">
+   <div class="row"><span class="age"><span class="num">8</span> أسابيع</span><span class="what">التطعيم الثلاثي، الجرعة الأولى<small>مع فحص عام وطارد ديدان</small></span><span class="pr num">90 ₪</span></div>
+   <div class="row next"><span class="age"><span class="num">12</span> أسبوع</span><span class="what">الثلاثي، الجرعة الثانية<small>هذا موعدها الجاي</small></span><span class="pr num">90 ₪</span></div>
+   <div class="row"><span class="age"><span class="num">16</span> أسبوع</span><span class="what">تطعيم السعار<small>بنعطيك شهادة تطعيم</small></span><span class="pr num">70 ₪</span></div>
+   <div class="row"><span class="age">كل سنة</span><span class="what">جرعة تقوية<small>ثلاثي وسعار مع بعض</small></span><span class="pr num">140 ₪</span></div>
+  </div>
+  <div class="remind"><span class="bell"></span><span>بنبعتلك تذكير عالواتساب قبل كل موعد بيومين، ما في داعي تحفظ التواريخ.</span></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>الخدمات <em>والأسعار</em></h2>
+  <p class="sub">أسعار تقريبية، والسعر النهائي بعد الكشف.</p>
+  <div class="svc">
+   <div class="s c1"><span class="ic"></span><h3>كشف عام</h3><p>فحص كامل ووزن ونصيحة أكل</p><span class="num">80 ₪</span></div>
+   <div class="s c2"><span class="ic"></span><h3>تعقيم قطة</h3><p>عملية بيوم واحد مع متابعة</p><span class="num">350 ₪</span></div>
+   <div class="s c3"><span class="ic"></span><h3>تحاليل دم</h3><p>النتيجة بنفس اليوم</p><span class="num">120 ₪</span></div>
+   <div class="s c4"><span class="ic"></span><h3>زيارة للبيت</h3><p>للحيوان اللي ما بتحمل الطريق</p><span class="num">150 ₪</span></div>
+   <div class="s c5"><span class="ic"></span><h3>تنظيف أسنان</h3><p>مع تخدير خفيف</p><span class="num">200 ₪</span></div>
+   <div class="s c6"><span class="ic"></span><h3>قص أظافر وتنظيف أذن</h3><p>بدون موعد مسبق</p><span class="num">30 ₪</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>جوا <em>العيادة</em></h2>
+  <div class="gal"><div class="g g1"><i></i></div><div class="g g2"><i></i><i></i><i></i><i></i><i></i></div><div class="g g3"></div><div class="g g4"></div><div class="g g5"></div><div class="g g6"></div></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="info">
+   <div class="box"><h3>ساعات الدوام</h3>
+    <div class="hr"><span>السبت إلى الخميس</span><span dir="ltr">9:00 - 19:00</span></div>
+    <div class="hr"><span>الجمعة</span><span dir="ltr">10:00 - 14:00</span></div>
+   </div>
+   <div class="box emg"><h3>طوارئ بالليل</h3><p>قطتك ما بتاكل أو تعبانة فجأة؟ ابعت صورة وفيديو عالواتساب والطبيب المناوب برد عليك.</p></div>
+   <div class="box"><h3>زيارات البيت لهاي المناطق</h3>
+    <div class="area"><span>نابلس</span><span>رفيديا</span><span>بيتا</span><span>حوارة</span><span>عصيرة</span><span>سبسطية</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="cta">
+   <h2>احجز موعد لحيوانك</h2>
+   <p>ابعت نوع الحيوان وعمره، وبنرد عليك بأقرب موعد فاضي.</p>
+   <a class="wa" href="https://adhamabuallan.github.io/sahl/wa/?c=P37"><i></i>احكي معنا عالواتساب</a>
+  </div>
+ </div>
+</section>
+<footer>عيادة رفيق البيطرية اسم تجريبي · صفحة مثال من سهل</footer>
+</body>
+</html>

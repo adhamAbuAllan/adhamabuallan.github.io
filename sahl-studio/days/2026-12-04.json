@@ -1,0 +1,29 @@
+{
+ "wa": "972595376623",
+ "posts": [
+  {
+   "code": "P37",
+   "date": "2026-12-04",
+   "day": "Friday",
+   "theme": "online-easy",
+   "format": "showcase-reel",
+   "kind": "video",
+   "idea": "A vet answers the same 'when is my cat's next vaccine, how much?' calls and messages all day; a page with the vaccination schedule by the pet's age, clear prices for check-ups and services, home-visit areas and a night emergency line answers it and the owner books in one message (vaccine-schedule-by-age angle, vet clinic site)",
+   "site": "vet",
+   "chip": "مثال من شغلنا",
+   "hook_html": "طول اليوم بسألوني: إيمتى <span class=\"em\">التطعيم</span> الجاي؟",
+   "sub": "صفحة بتعرض جدول التطعيم والأسعار، وبتحجز الموعد",
+   "note": "صفحة جاهزة خلال 24 ساعة",
+   "end_small": "الرابط بالوصف",
+   "scroll_to": 1903,
+   "points": [
+    "جدول التطعيم حسب العمر",
+    "أسعار الكشف والخدمات",
+    "تذكير قبل كل موعد"
+   ],
+   "notif": "بدي أحجز تطعيم لقطتي",
+   "wa_text": "مرحبا، بدي صفحة زي اللي شفتها (P37)",
+   "caption": "طول اليوم بسألوني: إيمتى التطعيم الجاي؟ 🐾\n\nهذا مثال من سهل: صفحة لعيادة بيطرية، صاحب القطة أو الكلب بشوف جدول التطعيم حسب العمر.\nوفيها أسعار الكشف والتعقيم والتحاليل، وزيارات البيت لأي مناطق.\nوبحجز موعده برسالة وحدة، وإنت بتكمل شغلك بالعيادة.\n\nصفحة زي هاي بتكون جاهزة خلال 24 ساعة.\nاحكي معنا عالواتساب 👇\nhttps://adhamabuallan.github.io/sahl/wa/?c=P37\n\n#عيادة_بيطرية #طبيب_بيطري #تطعيم_القطط #تصميم_مواقع #سهل"
+  }
+ ]
+}
