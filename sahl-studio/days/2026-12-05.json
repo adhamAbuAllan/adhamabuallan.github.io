@@ -1,0 +1,29 @@
+{
+ "wa": "972595376623",
+ "posts": [
+  {
+   "code": "P38",
+   "date": "2026-12-05",
+   "day": "Saturday",
+   "theme": "online-easy",
+   "format": "showcase-reel",
+   "kind": "video",
+   "idea": "Every pet owner messages the shop 'how much is the big bag, do you still have the food I took last time?' and the owner checks shelves and replies one by one; a page where every food bag shows its size and price per pet, litter and accessories prices, delivery fees per area and a 'bag ran out? reorder the same one' refill button answers it and the customer reorders in one message (same-bag refill angle, pet shop site)",
+   "site": "petshop",
+   "chip": "مثال من شغلنا",
+   "hook_html": "كل زبون بسأل: قديش <span class=\"em\">الكيس</span> الكبير؟",
+   "sub": "صفحة بتعرض كل كيس بحجمه وسعره، وبتوخد الطلب",
+   "note": "صفحة جاهزة خلال 24 ساعة",
+   "end_small": "الرابط بالوصف",
+   "scroll_to": 1400,
+   "points": [
+    "كل كيس بحجمه وسعره",
+    "اطلب نفس الكيس",
+    "توصيل حسب المنطقة"
+   ],
+   "notif": "بدي نفس كيس الأكل",
+   "wa_text": "مرحبا، بدي صفحة زي اللي شفتها (P38)",
+   "caption": "كل زبون بسأل: قديش كيس الأكل الكبير؟ 🐾\n\nهذا مثال من سهل: صفحة لمحل حيوانات أليفة، كل كيس أكل مكتوب حجمه وسعره.\nوفيها الرمل والإكسسوارات وأسعار التوصيل لكل منطقة.\nوصاحب القطة لما يخلص الكيس بطلب نفسه برسالة وحدة.\n\nصفحة زي هاي بتكون جاهزة خلال 24 ساعة.\nاحكي معنا عالواتساب 👇\nhttps://adhamabuallan.github.io/sahl/wa/?c=P38\n\n#محل_حيوانات_أليفة #أكل_قطط #حيوانات_أليفة #تصميم_مواقع #سهل"
+  }
+ ]
+}

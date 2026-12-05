@@ -192,7 +192,9 @@
    "key": "petshop",
    "ar": "محل حيوانات أليفة",
    "brief": "pet shop: food and supplies, delivery",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-05",
+   "code": "P38"
   },
   {
    "key": "phonerepair",
