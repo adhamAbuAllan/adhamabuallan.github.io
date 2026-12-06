@@ -200,7 +200,9 @@
    "key": "phonerepair",
    "ar": "تصليح جوالات",
    "brief": "phone repair: screen and battery prices, drop-off",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-06",
+   "code": "P39"
   },
   {
    "key": "furniture",
