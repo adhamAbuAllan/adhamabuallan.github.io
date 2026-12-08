@@ -208,7 +208,9 @@
    "key": "furniture",
    "ar": "معرض أثاث",
    "brief": "furniture showroom: collections, order on WhatsApp",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-08",
+   "code": "P40"
   },
   {
    "key": "carpentry",

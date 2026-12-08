@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>خشب وكتان للأثاث · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمعرض أثاث، كل قطعة بمقاساتها وسعرها وألوان قماشها، مع التوصيل والتركيب حسب المنطقة.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--bg:#F5EEE4;--card:#FFFBF5;--ink:#2B1D14;--mute:#7C6A5C;--line:#E4D6C4;--wal:#6B4226;--wal2:#8A5A3A;--olive:#6F7F4E;--terra:#C2613A;--sand:#E9D9C2;--wa:#1FAF54}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+.demo{background:var(--ink);color:var(--sand);font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+section{padding:18px 0}
+h2{font-size:22px;line-height:1.3;font-weight:700}
+h2 b{color:var(--terra);font-weight:700}
+.sub{color:var(--mute);font-size:13.5px;margin-top:2px}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(245,238,228,.97);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;line-height:1.15}
+.logo small{display:block;font-size:11.5px;font-weight:500;color:var(--mute)}
+.mark{width:36px;height:36px;border-radius:50%;background:var(--wal);position:relative;overflow:hidden}
+.mark:before{content:"";position:absolute;left:8px;right:8px;top:15px;height:9px;border-radius:5px 5px 2px 2px;background:var(--sand)}
+.mark:after{content:"";position:absolute;left:10px;right:10px;top:24px;height:5px;background:linear-gradient(90deg,var(--sand) 3px,transparent 3px,transparent calc(100% - 3px),var(--sand) 0)}
+.top .ask{background:var(--wa);color:#fff;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px}
+
+.hero{padding:22px 0 6px}
+.hero h1{font-size:29px;line-height:1.25;font-weight:700}
+.hero h1 span{color:var(--terra)}
+.hero p{font-size:14.5px;color:var(--mute);margin-top:8px}
+.room{margin-top:18px;height:190px;border-radius:24px;position:relative;overflow:hidden;background:linear-gradient(180deg,#EADCC8 0 64%,#C9A27E 64% 100%)}
+.room .win{position:absolute;top:18px;right:26px;width:70px;height:84px;border-radius:36px 36px 6px 6px;background:linear-gradient(180deg,#F9E7C4,#F3C98E);border:5px solid #FFF8EE}
+.room .lamp{position:absolute;top:0;left:52px;width:2px;height:46px;background:var(--wal)}
+.room .lamp:after{content:"";position:absolute;top:44px;left:-17px;width:36px;height:22px;border-radius:18px 18px 4px 4px;background:var(--olive)}
+.sofa{position:absolute;left:50%;transform:translateX(-50%);bottom:34px;width:220px;height:70px}
+.sofa .bk{position:absolute;inset:0 12px 26px;border-radius:18px 18px 6px 6px;background:var(--terra)}
+.sofa .st{position:absolute;left:6px;right:6px;bottom:10px;height:30px;border-radius:10px;background:#D4744A}
+.sofa .ar{position:absolute;bottom:10px;width:26px;height:44px;border-radius:12px;background:#B5552F}
+.sofa .ar.l{left:0}.sofa .ar.r{right:0}
+.sofa .lg{position:absolute;bottom:0;width:6px;height:12px;background:var(--wal)}
+.sofa .lg.l{left:22px}.sofa .lg.r{right:22px}
+.dim{position:absolute;left:50%;transform:translateX(-50%);bottom:12px;width:220px;height:14px;border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
+.dim:before{content:"";position:absolute;left:0;right:0;top:6px;border-top:2px dashed var(--ink)}
+.dim span{position:absolute;left:50%;top:-3px;transform:translateX(-50%);background:#C9A27E;padding:0 8px;font-size:12px;font-weight:800;font-family:Inter;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+.tag{position:absolute;top:16px;left:16px;background:var(--card);border-radius:12px;padding:6px 10px;font-size:12px;font-weight:700;box-shadow:0 6px 16px rgba(43,29,20,.12)}
+.hcta{display:flex;gap:10px;margin-top:18px}
+.hcta a{flex:1;text-align:center;padding:12px 0;border-radius:14px;font-weight:700;font-size:15px}
+.hcta .g{background:var(--wa);color:#fff}
+.hcta .o{background:var(--card);border:1px solid var(--line)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.steps i{display:block;width:28px;height:28px;margin:0 auto 6px;border-radius:50%;background:var(--wal);color:var(--sand);font-style:normal;font-family:Inter;font-weight:800;font-size:14px;line-height:28px}
+.steps b{display:block;color:var(--ink);font-size:14px}
+
+.items{display:grid;gap:12px;margin-top:14px}
+.it{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px}
+.pic{width:104px;height:96px;border-radius:14px;flex:none;position:relative;overflow:hidden}
+.it h3{font-size:16px;font-weight:700;line-height:1.3}
+.it .d{display:inline-flex;gap:6px;margin-top:5px;flex-wrap:wrap}
+.it .d span{unicode-bidi:plaintext;font-size:11.5px;background:var(--bg);border:1px dashed var(--wal2);color:var(--wal);border-radius:8px;padding:1px 7px;font-family:Inter,Plex;font-weight:600}
+.it .row{display:flex;justify-content:space-between;align-items:center;margin-top:7px}
+.it .pr{font-size:17px;color:var(--terra)}
+.sw{display:flex;gap:4px}
+.sw u{width:15px;height:15px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+/* CSS furniture */
+.p1{background:#EADCC8}.p1:before{content:"";position:absolute;left:12px;right:12px;top:30px;height:26px;border-radius:10px 10px 4px 4px;background:var(--olive)}
+.p1:after{content:"";position:absolute;left:8px;right:8px;top:52px;height:18px;border-radius:7px;background:#83945E;box-shadow:0 14px 0 -6px var(--wal)}
+.p2{background:#E3D3BD}.p2:before{content:"";position:absolute;left:10px;top:30px;width:84px;height:20px;border-radius:8px;background:var(--terra)}
+.p2:after{content:"";position:absolute;left:10px;top:30px;width:26px;height:50px;border-radius:8px;background:#B5552F;box-shadow:58px 20px 0 -2px #D4744A}
+.p3{background:#EFE3D2}.p3:before{content:"";position:absolute;left:14px;right:14px;top:38px;height:10px;border-radius:4px;background:var(--wal)}
+.p3:after{content:"";position:absolute;left:22px;top:48px;width:6px;height:32px;background:var(--wal);box-shadow:54px 0 0 var(--wal),-12px -18px 0 4px #CDB08E,66px -18px 0 4px #CDB08E}
+.p4{background:#E6D8C6}.p4:before{content:"";position:absolute;left:10px;right:10px;top:22px;height:30px;border-radius:12px 12px 0 0;background:var(--wal2)}
+.p4:after{content:"";position:absolute;left:10px;right:10px;top:48px;height:26px;border-radius:4px;background:#F7F0E6;box-shadow:inset 0 8px 0 #DCC9AF,0 6px 0 var(--wal)}
+.p5{background:#EADFCF}.p5:before{content:"";position:absolute;left:12px;right:12px;bottom:18px;height:30px;border-radius:6px;background:var(--wal);box-shadow:inset 0 -10px 0 #5A3720}
+.p5:after{content:"";position:absolute;left:26px;right:26px;top:14px;height:40px;border-radius:4px;background:#2B1D14;border:3px solid #3C2B20}
+
+.fab{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.fab div{text-align:center;font-size:12px;color:var(--mute)}
+.fab i{display:block;height:54px;border-radius:14px;margin-bottom:5px;background-size:8px 8px}
+.f1{background:#C2613A;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 2px,transparent 2px 6px)!important}
+.f2{background:#6F7F4E;background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.12) 0 2px,transparent 2px 6px)!important}
+.f3{background:#D9C7AE;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 5px)!important}
+.f4{background:#3E4A5C;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.1) 0 2px,transparent 2px 6px)!important}
+
+.del{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.del div{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;font-size:14.5px;border-top:1px solid var(--line)}
+.del div:first-child{border-top:0}
+.del b{font-family:Inter,Plex;font-weight:800}
+.del .free{color:var(--olive)}
+.inst{margin-top:12px;background:var(--wal);color:var(--sand);border-radius:20px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.inst i{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sand);color:var(--wal);font-style:normal;font-family:Inter;font-weight:800;font-size:18px;display:grid;place-items:center}
+.inst b{display:block;color:#fff;font-size:16px}
+.inst span{font-size:13px}
+
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.hrs div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;font-size:13.5px;color:var(--mute)}
+.hrs b{display:block;color:var(--ink);font-size:15px}
+
+.cta{margin:8px 0 18px;background:var(--ink);border-radius:24px;padding:22px 18px;text-align:center;color:var(--sand)}
+.cta h2{color:#fff}
+.cta p{font-size:14px;margin:6px 0 16px}
+.cta a{display:block;background:var(--wa);color:#fff;font-size:18px;font-weight:700;padding:16px 0;border-radius:16px;box-shadow:0 10px 24px rgba(31,175,84,.35)}
+footer{text-align:center;color:var(--mute);font-size:12px;padding:0 0 26px}
+</style>
+</head>
+<body>
+<div class="demo">مثال من سهل · صفحة تجريبية</div>
+<header class="top" data-sticky>
+ <div class="wrap">
+  <div class="logo"><span class="mark"></span><div>خشب وكتان<small>معرض أثاث وتنجيد</small></div></div>
+  <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P40">اسأل عالواتساب</a>
+ </div>
+</header>
+
+<main class="wrap">
+ <section class="hero">
+  <h1>قيس صالونك، واختار كنبة <span>بتفوت</span> فيه</h1>
+  <p>كل قطعة مكتوب عليها العرض والعمق والسعر وألوان القماش. بتختار من البيت، ومنوصل ومنركب لعندك.</p>
+  <div class="room">
+   <span class="win"></span><span class="lamp"></span>
+   <span class="tag">طقم ليمون · <bdi dir="ltr" class="n">6,900 ₪</bdi></span>
+   <div class="sofa"><span class="bk"></span><span class="st"></span><span class="ar l"></span><span class="ar r"></span><span class="lg l"></span><span class="lg r"></span></div>
+   <div class="dim"><span>220 cm</span></div>
+  </div>
+  <div class="hcta"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P40">ابعت مقاس صالونك</a><a class="o" href="#items">شوف القطع</a></div>
+  <div class="steps">
+   <div><i>1</i><b>قيس الحيط</b>بالمتر، من زاوية لزاوية</div>
+   <div><i>2</i><b>اختار القطعة</b>المقاس مكتوب تحتها</div>
+   <div><i>3</i><b>ابعت رسالة</b>ومنرد بالسعر النهائي</div>
+  </div>
+ </section>
+
+ <section id="items">
+  <h2>كل قطعة <b>بمقاسها</b> وسعرها</h2>
+  <p class="sub">أسعار مثال، شاملة التركيب</p>
+  <div class="items">
+   <div class="it"><div class="pic p1"></div><div style="flex:1"><h3>طقم كنب 3+2+1</h3><div class="d"><span>220×90 cm</span><span>كتان</span></div><div class="row"><span class="pr n"><bdi dir="ltr">6,900 ₪</bdi></span><span class="sw"><u style="background:#6F7F4E"></u><u style="background:#C2613A"></u><u style="background:#D9C7AE"></u></span></div></div></div>
+   <div class="it"><div class="pic p2"></div><div style="flex:1"><h3>كنبة زاوية</h3><div class="d"><span>280×200 cm</span><span>قماش مخمل</span></div><div class="row"><span class="pr n"><bdi dir="ltr">4,800 ₪</bdi></span><span class="sw"><u style="background:#C2613A"></u><u style="background:#3E4A5C"></u><u style="background:#D9C7AE"></u></span></div></div></div>
+   <div class="it"><div class="pic p3"></div><div style="flex:1"><h3>سفرة 6 كراسي</h3><div class="d"><span>180×90 cm</span><span>خشب زان</span></div><div class="row"><span class="pr n"><bdi dir="ltr">3,600 ₪</bdi></span><span class="sw"><u style="background:#6B4226"></u><u style="background:#CDB08E"></u></span></div></div></div>
+   <div class="it"><div class="pic p4"></div><div style="flex:1"><h3>غرفة نوم كاملة</h3><div class="d"><span>تخت 160×200</span><span>خزانة 4 أبواب</span></div><div class="row"><span class="pr n"><bdi dir="ltr">9,500 ₪</bdi></span><span class="sw"><u style="background:#8A5A3A"></u><u style="background:#F7F0E6"></u></span></div></div></div>
+   <div class="it"><div class="pic p5"></div><div style="flex:1"><h3>خزانة تلفزيون</h3><div class="d"><span>180×45 cm</span><span>جوز</span></div><div class="row"><span class="pr n"><bdi dir="ltr">1,200 ₪</bdi></span><span class="sw"><u style="background:#6B4226"></u><u style="background:#2B1D14"></u></span></div></div></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>اختار <b>القماش</b> قبل ما تيجي</h2>
+  <p class="sub">بنبعتلك عينة لباب البيت إذا بدك تشوفها عالضو</p>
+  <div class="fab">
+   <div><i class="f1"></i>طوبي</div>
+   <div><i class="f2"></i>زيتي</div>
+   <div><i class="f3"></i>كتان رملي</div>
+   <div><i class="f4"></i>كحلي</div>
+  </div>
+ </section>
+
+ <section>
+  <h2>التوصيل <b>والتركيب</b></h2>
+  <div class="del">
+   <div><span>نابلس وقراها</span><b class="free">مجانا</b></div>
+   <div><span>جنين وطولكرم</span><b><bdi dir="ltr">100 ₪</bdi></b></div>
+   <div><span>رام الله والبيرة</span><b><bdi dir="ltr">150 ₪</bdi></b></div>
+  </div>
+  <div class="inst"><i>10</i><div><b>تقسيط على 10 دفعات</b><span>بدون فوايد، على أي طقم فوق 3,000 شيكل</span></div></div>
+ </section>
+
+ <section>
+  <h2>المعرض <b>مفتوح</b></h2>
+  <div class="hrs">
+   <div><b>السبت لالخميس</b><bdi dir="ltr" class="n" style="font-weight:600">9:00 - 20:00</bdi></div>
+   <div><b>الجمعة</b>من بعد الصلاة لـ <bdi dir="ltr" class="n" style="font-weight:600">19:00</bdi></div>
+  </div>
+ </section>
+
+ <div class="cta">
+  <h2>ابعتلنا مقاس صالونك</h2>
+  <p>ومنقلك شو بيفوت فيه، بالسعر والتوصيل</p>
+  <a href="https://adhamabuallan.github.io/sahl/wa/?c=P40">احكي معنا عالواتساب</a>
+ </div>
+</main>
+<footer>خشب وكتان للأثاث · اسم تجريبي، صفحة مثال من سهل</footer>
+</body>
+</html>
