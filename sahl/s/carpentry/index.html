@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>منجرة لوح ومسمار · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمنجرة مطابخ وأبواب، كل نوع خشب بسعره بالمتر وعمره، مع زيارة قياس مجانية.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--paper:#EFEDE6;--card:#FFFFFF;--navy:#14304F;--navy2:#1E4470;--ink:#16202B;--mute:#5F6B78;--line:#D9D6CC;--pen:#E8732C;--oak:#C89B5E;--oak2:#A87A42;--wa:#1FAF54}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+.demo{background:var(--pen);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+section{padding:18px 0}
+h2{font-size:22px;line-height:1.3;font-weight:700;color:var(--navy)}
+h2 b{color:var(--pen);font-weight:700}
+.sub{color:var(--mute);font-size:13.5px;margin-top:2px}
+
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;line-height:1.15}
+.logo small{display:block;font-size:11.5px;font-weight:500;color:#A9BCD3}
+.mark{width:36px;height:36px;border-radius:9px;background:var(--oak);position:relative;overflow:hidden;background-image:repeating-linear-gradient(100deg,transparent 0 5px,rgba(120,80,30,.35) 5px 6px)}
+.mark:after{content:"";position:absolute;left:15px;top:6px;width:6px;height:24px;border-radius:2px;background:var(--navy)}
+.mark:before{content:"";position:absolute;left:11px;top:6px;width:14px;height:5px;border-radius:2px;background:var(--navy)}
+.top .ask{background:var(--wa);color:#fff;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px}
+
+.hero{padding:22px 0 6px}
+.hero h1{font-size:29px;line-height:1.25;font-weight:700;color:var(--navy)}
+.hero h1 span{color:var(--pen)}
+.hero p{font-size:14.5px;color:var(--mute);margin-top:8px}
+.bp{margin-top:18px;height:210px;border-radius:20px;position:relative;overflow:hidden;background:var(--navy);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:18px 18px}
+.bp .up{position:absolute;top:34px;left:34px;right:34px;height:46px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.bp .lo{position:absolute;top:100px;left:34px;right:34px;height:62px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.bp .up i,.bp .lo i{border:2px solid #CFE0F2;border-radius:3px;position:relative}
+.bp .lo i:after,.bp .up i:after{content:"";position:absolute;bottom:6px;left:50%;width:14px;margin-left:-7px;height:2px;background:#CFE0F2}
+.bp .top2{position:absolute;top:94px;left:28px;right:28px;height:4px;background:var(--oak)}
+.bp .dm{position:absolute;left:34px;right:34px;bottom:20px;height:14px;border-left:2px solid var(--pen);border-right:2px solid var(--pen)}
+.bp .dm:before{content:"";position:absolute;left:0;right:0;top:6px;border-top:2px dashed var(--pen)}
+.bp .dm span{position:absolute;left:50%;top:-4px;transform:translateX(-50%);background:var(--navy);padding:0 8px;font-size:12px;font-weight:800;font-family:Inter;color:#FFD3B5;direction:ltr;unicode-bidi:isolate}
+.bp .lbl{position:absolute;top:10px;right:14px;font-size:11.5px;color:#A9BCD3;font-weight:600}
+.bp .tag{position:absolute;top:8px;left:12px;background:#fff;color:var(--navy);border-radius:10px;padding:4px 10px;font-size:12px;font-weight:700}
+.hcta{display:flex;gap:10px;margin-top:18px}
+.hcta a{flex:1;text-align:center;padding:12px 0;border-radius:14px;font-weight:700;font-size:15px}
+.hcta .g{background:var(--wa);color:#fff}
+.hcta .o{background:var(--card);border:1px solid var(--line);color:var(--navy)}
+
+.mats{display:grid;gap:12px;margin-top:14px}
+.mat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;gap:12px;align-items:stretch}
+.sw{width:74px;flex:none;border-radius:12px}
+.s1{background:#E9E4DA;background-image:linear-gradient(135deg,rgba(255,255,255,.7),transparent 60%)}
+.s2{background:#F7F7F5;background-image:linear-gradient(120deg,#fff 0 30%,#E6E9EE 31% 45%,#fff 46%)}
+.s3{background:var(--oak);background-image:repeating-linear-gradient(95deg,transparent 0 6px,rgba(110,70,25,.35) 6px 7px,transparent 7px 13px),radial-gradient(ellipse at 30% 60%,rgba(110,70,25,.45) 0 6px,transparent 7px)}
+.mat h3{font-size:16px;color:var(--navy)}
+.mat .pr{font-size:17px;color:var(--pen);margin-top:2px}
+.mat .pr small{font-family:Plex;font-size:12px;color:var(--mute);font-weight:500}
+.bar{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute);margin-top:5px}
+.bar u{flex:1;height:6px;border-radius:3px;background:#E6E3DA;position:relative;overflow:hidden;text-decoration:none}
+.bar u:after{content:"";position:absolute;top:0;bottom:0;right:0;width:var(--w);background:var(--navy2);border-radius:3px}
+.bar span{width:64px}
+
+.calc{margin-top:14px;background:var(--navy);color:#fff;border-radius:18px;padding:16px}
+.calc .r{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.calc .r:last-child{border:0;font-size:17px;font-weight:700;padding-top:10px}
+.calc .r:last-child bdi{color:#FFB98A}
+
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;font-size:14px;font-weight:700;color:var(--navy)}
+.w small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+.w .pic{height:96px;border-radius:12px;margin-bottom:8px;position:relative;overflow:hidden}
+.g1{background:#DCE6EF}
+.g1:before{content:"";position:absolute;left:34%;right:34%;top:12px;bottom:0;background:var(--oak2);border-radius:4px 4px 0 0;background-image:repeating-linear-gradient(90deg,transparent 0 7px,rgba(60,35,10,.25) 7px 8px)}
+.g1:after{content:"";position:absolute;left:40%;top:52px;width:5px;height:5px;border-radius:50%;background:#F4D9A8}
+.g2{background:#F2E6D6}
+.g2:before{content:"";position:absolute;left:14px;right:14px;top:12px;height:30px;background:linear-gradient(90deg,#fff 0 32%,transparent 32% 34%,#fff 34% 66%,transparent 66% 68%,#fff 68%)}
+.g2:after{content:"";position:absolute;left:14px;right:14px;bottom:10px;height:38px;background:linear-gradient(90deg,var(--navy2) 0 32%,transparent 32% 34%,var(--navy2) 34% 66%,transparent 66% 68%,var(--navy2) 68%);border-top:4px solid var(--oak)}
+.g3{background:#E7E2F0}
+.g3:before{content:"";position:absolute;left:18px;right:18px;top:10px;bottom:0;background:linear-gradient(90deg,#F3EBDD 0 49%,#B79A72 49% 51%,#F3EBDD 51%);border-radius:4px 4px 0 0}
+.g3:after{content:"";position:absolute;left:46%;top:44px;width:8%;height:3px;background:var(--navy);box-shadow:0 0 0 0 transparent}
+.g4{background:#E0EEE6}
+.g4:before{content:"";position:absolute;left:20px;right:20px;top:20px;height:6px;background:var(--oak2);box-shadow:0 26px 0 var(--oak2),0 52px 0 var(--oak2)}
+.g4:after{content:"";position:absolute;left:30px;top:6px;width:14px;height:14px;border-radius:3px;background:var(--pen);box-shadow:40px 0 0 var(--navy2),20px 26px 0 #7FAF8E,60px 52px 0 var(--pen)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.steps i{display:block;width:28px;height:28px;margin:0 auto 6px;border-radius:8px;background:var(--pen);color:#fff;font-style:normal;font-family:Inter;font-weight:800;font-size:14px;line-height:28px}
+.steps b{display:block;color:var(--navy);font-size:14px}
+
+.info{display:grid;gap:8px;margin-top:12px}
+.info div{display:flex;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 14px;font-size:14px}
+.info b{color:var(--navy)}
+
+.cta{margin:18px 0 22px;background:var(--navy);color:#fff;border-radius:22px;padding:22px 18px;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#C3D2E3;font-size:14px;margin-top:4px}
+.cta a{display:block;margin-top:14px;background:var(--wa);color:#fff;font-weight:700;font-size:18px;padding:15px 0;border-radius:16px}
+footer{text-align:center;font-size:12px;color:var(--mute);padding:0 16px 22px}
+</style>
+</head>
+<body>
+<div class="demo">مثال من سهل · صفحة تجريبية</div>
+<header class="top" data-sticky>
+ <div class="wrap">
+  <div class="logo"><span class="mark"></span><div>لوح ومسمار<small>منجرة مطابخ وأبواب</small></div></div>
+  <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P41">اطلب تسعيرة</a>
+ </div>
+</header>
+
+<main class="wrap">
+ <section class="hero">
+  <h1>شوف ليش كل خشب إله <span>سعر</span> قبل ما تطلب</h1>
+  <p>كل نوع خشب مكتوب جنبه سعر المتر وقديش بعيش وقديش بتحمل الرطوبة. بتختار عن فهم، ومنيجي نقيس ببلاش.</p>
+  <div class="bp">
+   <span class="lbl">رسمة مطبخ</span>
+   <span class="tag">هاي جلوس · <bdi dir="ltr" class="n">2,400 ₪</bdi> للمتر</span>
+   <div class="up"><i></i><i></i><i></i><i></i></div>
+   <span class="top2"></span>
+   <div class="lo"><i></i><i></i><i></i><i></i></div>
+   <div class="dm"><span>3.20 m</span></div>
+  </div>
+  <div class="hcta"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P41">احجز زيارة قياس</a><a class="o" href="#mats">قارن الخشب</a></div>
+ </section>
+
+ <section id="mats">
+  <h2>نفس المطبخ، <b>3 أسعار</b></h2>
+  <p class="sub">أسعار مثال للمتر الطولي، شاملة التركيب</p>
+  <div class="mats">
+   <div class="mat"><div class="sw s1"></div><div style="flex:1"><h3>MDF مدهون</h3><div class="pr n"><bdi dir="ltr">1,800 ₪</bdi> <small>للمتر</small></div>
+    <div class="bar"><span>العمر</span><u style="--w:45%"></u></div><div class="bar"><span>الرطوبة</span><u style="--w:40%"></u></div></div></div>
+   <div class="mat"><div class="sw s2"></div><div style="flex:1"><h3>هاي جلوس</h3><div class="pr n"><bdi dir="ltr">2,400 ₪</bdi> <small>للمتر</small></div>
+    <div class="bar"><span>العمر</span><u style="--w:70%"></u></div><div class="bar"><span>الرطوبة</span><u style="--w:72%"></u></div></div></div>
+   <div class="mat"><div class="sw s3"></div><div style="flex:1"><h3>خشب زان طبيعي</h3><div class="pr n"><bdi dir="ltr">3,600 ₪</bdi> <small>للمتر</small></div>
+    <div class="bar"><span>العمر</span><u style="--w:95%"></u></div><div class="bar"><span>الرطوبة</span><u style="--w:85%"></u></div></div></div>
+  </div>
+  <div class="calc">
+   <div class="r"><span>مطبخك</span><bdi dir="ltr" class="n">4 m</bdi></div>
+   <div class="r"><span>هاي جلوس</span><bdi dir="ltr" class="n">× 2,400 ₪</bdi></div>
+   <div class="r"><span>سعر تقريبي</span><bdi dir="ltr" class="n">9,600 ₪</bdi></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>شو <b>منعمل</b></h2>
+  <div class="work">
+   <div class="w"><div class="pic g1"></div>أبواب داخلية<small>من <bdi dir="ltr" class="n">1,200 ₪</bdi></small></div>
+   <div class="w"><div class="pic g2"></div>مطابخ<small>من <bdi dir="ltr" class="n">1,800 ₪</bdi> للمتر</small></div>
+   <div class="w"><div class="pic g3"></div>خزاين حيط<small>من <bdi dir="ltr" class="n">1,500 ₪</bdi> للمتر</small></div>
+   <div class="w"><div class="pic g4"></div>رفوف ومكتبات<small>من <bdi dir="ltr" class="n">450 ₪</bdi></small></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>من القياس <b>للتركيب</b></h2>
+  <div class="steps">
+   <div><i>1</i><b>زيارة قياس</b>ببلاش، بنفس الأسبوع</div>
+   <div><i>2</i><b>رسمة وسعر</b>قبل ما تدفع شي</div>
+   <div><i>3</i><b>تركيب</b>خلال 3 لـ 4 أسابيع</div>
+  </div>
+  <div class="info">
+   <div><b>الدوام</b><span>السبت للخميس <bdi dir="ltr" class="n" style="font-weight:600">8:00 - 17:00</bdi></span></div>
+   <div><b>منطقة الشغل</b><span>نابلس وقراها وطولكرم</span></div>
+   <div><b>الكفالة</b><span>سنتين على المفصلات والسكك</span></div>
+  </div>
+ </section>
+
+ <div class="cta">
+  <h2>ابعتلنا صورة مطبخك</h2>
+  <p>ومنحكيلك أي خشب بيناسبه وقديش بيطلع سعره</p>
+  <a href="https://adhamabuallan.github.io/sahl/wa/?c=P41">احكي معنا عالواتساب</a>
+ </div>
+</main>
+<footer>منجرة لوح ومسمار · اسم تجريبي، صفحة مثال من سهل</footer>
+</body>
+</html>

@@ -216,7 +216,9 @@
    "key": "carpentry",
    "ar": "منجرة",
    "brief": "carpentry workshop: kitchens and doors, free quote",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-09",
+   "code": "P41"
   },
   {
    "key": "aluminum",
