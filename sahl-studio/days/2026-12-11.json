@@ -1,0 +1,29 @@
+{
+ "wa": "972595376623",
+ "posts": [
+  {
+   "code": "P43",
+   "date": "2026-12-11",
+   "day": "Friday",
+   "theme": "online-easy",
+   "format": "showcase-reel",
+   "kind": "video",
+   "idea": "People put off calling a plumber because they are afraid of the bill, so a small leak waits until it is a flooded ceiling; a page with the visit fee (deducted from the job), a fixed price next to every common job (leak detection, unblocking drains, tap swap, water heater service, toilet install, full bathroom from), a 'what is dripping at your place' picker and a send-a-photo-of-the-leak flow gives the price before the visit so the customer calls today (price-before-the-visit, fear-of-the-bill angle, plumber site)",
+   "site": "plumber",
+   "chip": "مثال من شغلنا",
+   "hook_html": "الزبون خايف يتصل بالسبّاك من <span class=\"em\">الفاتورة</span>",
+   "sub": "صفحة بتحكي سعر كل شغلة قبل الزيارة",
+   "note": "صفحة جاهزة خلال 24 ساعة",
+   "end_small": "الرابط بالوصف",
+   "scroll_to": 1465,
+   "points": [
+    "سعر كل شغلة مكتوب",
+    "صوّر التسريب وابعته",
+    "طوارئ بالليل"
+   ],
+   "notif": "هاي صورة التسريب تحت المجلى",
+   "wa_text": "مرحبا، بدي صفحة زي اللي شفتها (P43)",
+   "caption": "الزبون خايف يتصل بالسبّاك من الفاتورة 🔧\n\nهذا مثال من سهل: صفحة لفني صحية، كل شغلة مكتوب جنبها سعرها.\nالزبون بيعرف أجرة الزيارة وسعر فتح المجاري أو كشف التسريب قبل ما يتصل.\nوبيصوّر التسريب وبيبعته برسالة، وانت بتعرف شو بدك تجيب معك.\n\nصفحة زي هاي بتكون جاهزة خلال 24 ساعة.\nاحكي معنا عالواتساب 👇\nhttps://adhamabuallan.github.io/sahl/wa/?c=P43\n\n#فني_صحية #سباك #صيانة_منازل #تصميم_مواقع #سهل"
+  }
+ ]
+}

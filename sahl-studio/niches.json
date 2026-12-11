@@ -232,7 +232,9 @@
    "key": "plumber",
    "ar": "فني صحية",
    "brief": "plumber: services, emergency call on WhatsApp",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-11",
+   "code": "P43"
   },
   {
    "key": "electrician",
