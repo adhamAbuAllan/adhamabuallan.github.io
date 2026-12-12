@@ -240,7 +240,9 @@
    "key": "electrician",
    "ar": "كهربائي",
    "brief": "electrician: installs and repairs, booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-12",
+   "code": "P44"
   },
   {
    "key": "cleaning",

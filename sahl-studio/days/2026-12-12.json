@@ -1,0 +1,29 @@
+{
+ "wa": "972595376623",
+ "posts": [
+  {
+   "code": "P44",
+   "date": "2026-12-12",
+   "day": "Saturday",
+   "theme": "online-easy",
+   "format": "showcase-reel",
+   "kind": "video",
+   "idea": "Every power cut the electrician's phone rings with the same 'which UPS or inverter do I need, how long will it last, how much?' and he explains it call after call; a page that sorts backup-power packages by what you want to keep running (router and lights, the basic home with the fridge, the whole house on solar) with how many hours each lasts and its installed price, plus fixed prices for common jobs and urgent warning signs, lets the customer pick a package before calling (pick-by-what-stays-on backup power angle, electrician site)",
+   "site": "electrician",
+   "chip": "مثال من شغلنا",
+   "hook_html": "كل ما تقطع الكهربا بيرن <span class=\"em\">تلفونك</span>",
+   "sub": "صفحة بتعرض باقات الكهربا الاحتياطية بأسعارها",
+   "note": "صفحة جاهزة خلال 24 ساعة",
+   "end_small": "الرابط بالوصف",
+   "scroll_to": 1464,
+   "points": [
+    "باقة حسب حاجتك",
+    "قديش بتصمد مكتوب",
+    "سعر كل شغلة"
+   ],
+   "notif": "بدي باقة الثلاجة والراوتر",
+   "wa_text": "مرحبا، بدي صفحة زي اللي شفتها (P44)",
+   "caption": "كل ما تقطع الكهربا بيرن تلفونك ⚡\n\nهذا مثال من سهل: صفحة لفني كهربا، فيها باقات كهربا احتياطية حسب شو بدك يضل شغال.\nالزبون بيشوف قديش بتصمد كل باقة وقديش سعرها قبل ما يتصل.\nوأسعار الشغل العادي مكتوبة، من تركيب بريزة لحد لوحة القواطع.\n\nصفحة زي هاي بتكون جاهزة خلال 24 ساعة.\nاحكي معنا عالواتساب 👇\nhttps://adhamabuallan.github.io/sahl/wa/?c=P44\n\n#كهربائي #فني_كهرباء #كهربا_احتياطية #تصميم_مواقع #سهل"
+  }
+ ]
+}
