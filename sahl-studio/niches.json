@@ -248,7 +248,9 @@
    "key": "cleaning",
    "ar": "شركة تنظيف",
    "brief": "cleaning company: homes and offices, packages, booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-13",
+   "code": "P45"
   },
   {
    "key": "laundry",
