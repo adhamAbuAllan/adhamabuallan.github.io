@@ -256,7 +256,9 @@
    "key": "laundry",
    "ar": "مصبغة",
    "brief": "laundry and dry cleaning: price list, pickup and delivery",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-14",
+   "code": "P46"
   },
   {
    "key": "tailor",
