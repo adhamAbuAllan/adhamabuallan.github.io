@@ -264,7 +264,9 @@
    "key": "tailor",
    "ar": "خياطة وتفصيل",
    "brief": "tailor: dresses and abayas made to measure, booking",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-15",
+   "code": "P47"
   },
   {
    "key": "boutique",

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مشغل سبع غرز · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمشغل خياطة، كم متر قماش لكل تصميم حسب الطول، وسعر التفصيل ومواعيد القياس.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--wine:#A3123A;--wine2:#7E0B2B;--ink:#2A0A14;--paper:#E8EBEF;--card:#FFFFFF;--tape:#FFC400;--pink:#F3C6D0;--rose:#E5557A;--mute:#6B5760;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+bdi.n{white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.demo{background:var(--ink);color:var(--pink);font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--wine);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;font-size:20px;line-height:1.2}
+.logo i{display:block;height:3px;margin-top:5px;background:repeating-linear-gradient(270deg,var(--tape) 0 10px,transparent 10px 15.8px);width:104.8px}
+.ask{background:var(--tape);color:var(--ink);font-weight:700;font-size:14px;padding:9px 16px;border-radius:6px}
+.hero{background:var(--wine);color:#fff;overflow:hidden}
+.hero .wrap{position:relative;padding-top:18px;padding-bottom:26px}
+.hero h1{font-size:38px;line-height:1.22;font-weight:700}
+.hero p{font-size:16px;margin-top:10px;color:#FBE3E9;max-width:300px}
+.form{display:block;width:100%;height:250px;margin:10px 0 14px}
+.hcta{display:flex;gap:10px}
+.hcta a{flex:1;text-align:center;font-weight:700;font-size:15.5px;padding:14px 8px;border-radius:6px}
+.g{background:var(--wa);color:#04210F}
+.o{background:var(--ink);color:#fff}
+.tape{height:30px;background:var(--tape);position:relative;background-image:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 40px),repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 8px);background-size:100% 15px,100% 8px;background-repeat:no-repeat}
+section{padding:30px 0 0;scroll-margin-top:72px}
+h2{font-size:26px;line-height:1.3;font-weight:700}
+.sub{color:var(--mute);font-size:15px;margin-top:3px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px;background:#D6DBE2;padding:6px;border-radius:8px}
+.pick button{background:transparent;padding:10px 4px;border-radius:5px;font-weight:600;font-size:14.5px}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+.cut{display:grid;grid-template-columns:64px 1fr auto;gap:0 12px;align-items:center;background:var(--card);margin-top:10px;padding:14px 14px 0;border-radius:8px;overflow:hidden}
+.cut svg{width:64px;height:106px}
+.cut h3{font-size:17.5px;line-height:1.35;font-weight:700}
+.cut p{font-size:13.5px;color:var(--mute);line-height:1.45;margin-top:2px}
+.price{font-size:14px;font-weight:600;margin-top:5px}
+.price bdi{font-size:17px;color:var(--wine)}
+.need{text-align:center;min-width:62px}
+.need b{display:block;font-size:34px;line-height:1.05;letter-spacing:-.03em}
+.need span{font-size:14px;font-weight:600}
+.rail{grid-column:1/-1;margin:10px -14px 0;height:22px;background:#F1F3F6}
+.rail i{display:block;height:100%;background-color:var(--tape);background-image:repeating-linear-gradient(270deg,var(--ink) 0 2px,transparent 2px 28.58px),repeating-linear-gradient(270deg,var(--ink) 0 1px,transparent 1px 7.145px);background-size:100% 14px,100% 7px;background-repeat:no-repeat;transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.tip{font-size:14px;color:var(--mute);margin-top:10px}
+.fab{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;text-align:center}
+.sw{height:104px;clip-path:polygon(0 0,100% 0,100% 92%,90% 100%,80% 92%,70% 100%,60% 92%,50% 100%,40% 92%,30% 100%,20% 92%,10% 100%,0 92%)}
+.s1{background:repeating-linear-gradient(45deg,#34121D 0 2px,#4A1E2C 2px 4px)}
+.s2{background:linear-gradient(100deg,#F3C6D0 0 18%,#FBE6EB 30%,#EBA9B9 48%,#FBE6EB 66%,#F3C6D0)}
+.s3{background:linear-gradient(100deg,#7E0B2B,#A3123A 22%,#5E0820 45%,#A3123A 70%,#6B0A26)}
+.s4{background:linear-gradient(115deg,#8C97A6,#E9EEF4 28%,#98A4B4 46%,#F4F7FA 64%,#8C97A6)}
+.fab b{display:block;font-size:15px;margin-top:5px}
+.fab bdi{font-size:14.5px;color:var(--wine)}
+.fit{background:var(--ink);color:#fff;margin-top:34px;padding:28px 0}
+.fit .sub{color:var(--pink)}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.slots a{background:#431624;border-radius:6px;padding:12px 14px;font-weight:700;font-size:16px}
+.slots small{display:block;font-size:13.5px;font-weight:500;color:var(--pink)}
+.slots .first{background:var(--rose);color:var(--ink)}
+.slots .first small{color:var(--ink)}
+.fix{margin-top:12px}
+.fix li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;font-size:16.5px;font-weight:600;padding:7px 0}
+.fix bdi{font-size:18px;color:var(--wine)}
+.fix i{flex:1;margin:0 10px;height:3px;background:repeating-linear-gradient(90deg,#B4A3AA 0 8px,transparent 8px 14px)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:15px}
+.info h2{font-size:19px}
+.end{background:var(--wine);color:#fff;margin-top:30px;padding:28px 0 22px;text-align:center}
+.end p{color:#FBE3E9;font-size:15px;margin-top:6px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;background:var(--wa);color:#04210F;font-weight:700;font-size:20px;padding:18px 14px;border-radius:8px}
+.big svg{width:24px;height:24px}
+.foot{font-size:12.5px;color:var(--pink);margin-top:18px}
+@media (prefers-reduced-motion:reduce){.rail i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top" data-sticky><div class="demo">مثال من سهل · صفحة تجريبية</div><div class="wrap">
+ <div class="logo">مشغل سبع غرز<i></i></div>
+ <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P47">احجزي قياس</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <h1>كم متر<br>قماش بدك؟</h1>
+ <p>اختاري التصميم وطولك، وبتعرفي كم متر تشتري وقديش التفصيل.</p>
+ <svg class="form" viewBox="0 0 343 250" aria-hidden="true">
+  <path d="M0 196 Q60 180 120 200 T343 190 V250 H0Z" fill="#7E0B2B"/>
+  <path d="M171 178V236" stroke="#2A0A14" stroke-width="7"/><path d="M128 240 Q171 218 214 240Z" fill="#2A0A14"/>
+  <path d="M160 10h22v16q0 8 14 12l22 7q8 4 6 16l-8 38q-4 18 4 34l10 44q-58 16-118 0l10-44q8-16 4-34l-8-38q-2-12 6-16l22-7q14-4 14-12z" fill="#F3C6D0"/>
+  <path d="M171 34V184M130 100Q171 112 212 100" fill="none" stroke="#A3123A" stroke-width="2" stroke-dasharray="6 5"/>
+  <ellipse cx="171" cy="10" rx="13" ry="5" fill="#2A0A14"/>
+  <path d="M150 34 Q171 62 192 34" fill="none" stroke="#FFC400" stroke-width="13"/>
+  <path d="M150 34 Q140 80 146 150 M192 34 Q206 84 196 132" fill="none" stroke="#FFC400" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M150 34 Q140 80 146 150 M192 34 Q206 84 196 132 M150 34 Q171 62 192 34" fill="none" stroke="#2A0A14" stroke-width="7" stroke-dasharray="1.5 7"/>
+  <g transform="translate(284 60)"><rect x="-20" y="0" width="40" height="9" rx="2" fill="#2A0A14"/><rect x="-15" y="9" width="30" height="52" fill="#E5557A"/><path d="M-15 18L15 23M-15 28L15 33M-15 38L15 43M-15 48L15 53" stroke="#A3123A" stroke-width="2"/><rect x="-20" y="61" width="40" height="9" rx="2" fill="#2A0A14"/><path d="M-15 54 Q-58 84 -30 116 T-72 152" fill="none" stroke="#E5557A" stroke-width="2.4"/></g>
+  <g transform="translate(54 108) rotate(-24)" fill="none" stroke="#E8EBEF" stroke-width="7"><circle cx="-16" cy="42" r="13"/><circle cx="18" cy="42" r="13"/><path d="M-9 30 L16 -42M11 30 L-14 -42" stroke-linecap="round"/><circle cx="1" cy="2" r="2" fill="#2A0A14" stroke="#2A0A14" stroke-width="3"/></g>
+ </svg>
+ <div class="hcta"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P47">ابعتي التصميم</a><a class="o" href="#cuts">شوفي الأمتار</a></div>
+</div></div>
+<div class="tape"></div>
+
+<section id="cuts"><div class="wrap">
+ <h2>كم متر لكل تصميم؟</h2>
+ <div class="sub">اختاري طولك، والأمتار بتتغير لحالها</div>
+ <div class="pick" role="group" aria-label="طولك بالسنتيمتر">
+  <button aria-pressed="false">تحت <bdi class="n">160</bdi></button><button aria-pressed="true"><bdi class="n">160</bdi> لـ <bdi class="n">170</bdi></button><button aria-pressed="false">فوق <bdi class="n">170</bdi></button>
+ </div>
+ <article class="cut" data-m="3,3.25,3.5">
+   <svg viewBox="0 0 72 120" aria-hidden="true"><path d="M26 12 L36 16 L46 12 L58 20 L68 62 L58 65 L53 42 L56 112 L16 112 L19 42 L14 65 L4 62 L14 20Z" fill="#2A0A14"/><path d="M36 16V112" stroke="#F3C6D0" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M26 12 Q36 24 46 12" fill="none" stroke="#FFC400" stroke-width="3"/></svg>
+   <div class="cx"><h3>عباية قصة مستقيمة</h3><p>بتلبق للدوام ولكل يوم</p>
+    <div class="price">التفصيل <bdi class="n">120 ₪</bdi></div></div>
+   <div class="need"><b class="n">3.25</b><span>متر</span></div>
+   <div class="rail"><i style="width:54.17%"></i></div>
+  </article>
+<article class="cut" data-m="4.5,5,5.5">
+   <svg viewBox="0 0 72 120" aria-hidden="true"><path d="M26 12 L36 16 L46 12 L56 20 L70 54 L60 60 L51 40 L70 112 Q36 120 2 112 L21 40 L12 60 L2 54 L16 20Z" fill="#A3123A"/><path d="M30 50 L20 112 M42 50 L52 112 M36 46V114" stroke="#F3C6D0" stroke-width="1.6" stroke-dasharray="4 3"/></svg>
+   <div class="cx"><h3>عباية كلوش</h3><p>واسعة، وبتاخد قماش أكتر</p>
+    <div class="price">التفصيل <bdi class="n">160 ₪</bdi></div></div>
+   <div class="need"><b class="n">5</b><span>متر</span></div>
+   <div class="rail"><i style="width:83.33%"></i></div>
+  </article>
+<article class="cut" data-m="3.5,4,4.5">
+   <svg viewBox="0 0 72 120" aria-hidden="true"><path d="M22 10 L28 24 Q36 30 44 24 L50 10 L54 12 L50 34 L46 48 Q56 80 66 112 Q36 120 6 112 Q16 80 26 48 L22 34 L18 12Z" fill="#E5557A"/><path d="M26 48 H46" stroke="#FFC400" stroke-width="5"/><path d="M36 54 L34 114" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 3"/></svg>
+   <div class="cx"><h3>فستان سهرة طويل</h3><p>السعر شامل البطانة وبروفتين</p>
+    <div class="price">التفصيل <bdi class="n">250 ₪</bdi></div></div>
+   <div class="need"><b class="n">4</b><span>متر</span></div>
+   <div class="rail"><i style="width:66.67%"></i></div>
+  </article>
+<article class="cut" data-m="3.25,3.5,3.75">
+   <svg viewBox="0 0 72 120" aria-hidden="true"><path d="M22 60 L50 60 L58 104 L14 104Z" fill="#A3123A"/><path d="M26 10 L36 28 L46 10 L58 18 L68 56 L58 60 L52 38 L54 66 L18 66 L20 38 L14 60 L4 56 L14 18Z" fill="#2A0A14"/><path d="M36 28V66" stroke="#F3C6D0" stroke-width="1.6"/><circle cx="41" cy="40" r="2.4" fill="#FFC400"/><circle cx="41" cy="52" r="2.4" fill="#FFC400"/></svg>
+   <div class="cx"><h3>طقم جاكيت وتنورة</h3><p>الجاكيت مبطن، والتنورة ميدي</p>
+    <div class="price">التفصيل <bdi class="n">280 ₪</bdi></div></div>
+   <div class="need"><b class="n">3.5</b><span>متر</span></div>
+   <div class="rail"><i style="width:58.33%"></i></div>
+  </article>
+ <p class="tip">الأمتار تقريبية لقماش عرضه <bdi class="n">150</bdi> سم. قبل ما تشتري، ابعتيلنا صورة التصميم ومنأكدلك.</p>
+</div></section>
+
+<section><div class="wrap">
+ <h2>ما عندك قماش؟ موجود عنا</h2>
+ <div class="sub">السعر للمتر الواحد</div>
+ <div class="fab">
+  <div><div class="sw s1"></div><b>كريب</b><bdi class="n">25 ₪</bdi></div>
+  <div><div class="sw s2"></div><b>شيفون</b><bdi class="n">20 ₪</bdi></div>
+  <div><div class="sw s3"></div><b>مخمل</b><bdi class="n">45 ₪</bdi></div>
+  <div><div class="sw s4"></div><b>ساتان</b><bdi class="n">30 ₪</bdi></div>
+ </div>
+</div></section>
+
+<div class="fit"><div class="wrap">
+ <h2>مواعيد القياس هالأسبوع</h2>
+ <div class="sub">القياس بياخد ربع ساعة، والبروفة بعد أسبوع</div>
+ <div class="slots">
+  <a class="first" href="https://adhamabuallan.github.io/sahl/wa/?c=P47">الأربعاء<small>الساعة <bdi class="n">4</bdi> العصر</small></a>
+  <a href="https://adhamabuallan.github.io/sahl/wa/?c=P47">الخميس<small>الساعة <bdi class="n">11</bdi> الصبح</small></a>
+  <a href="https://adhamabuallan.github.io/sahl/wa/?c=P47">السبت<small>الساعة <bdi class="n">5</bdi> العصر</small></a>
+  <a href="https://adhamabuallan.github.io/sahl/wa/?c=P47">الأحد<small>الساعة <bdi class="n">12</bdi> الظهر</small></a>
+ </div>
+</div></div>
+
+<section><div class="wrap">
+ <h2>تصليحات عالسريع</h2>
+ <ul class="fix">
+  <li>تقصير عباية أو فستان<i></i><bdi class="n">15 ₪</bdi></li>
+  <li>تضييق من الجناب<i></i><bdi class="n">25 ₪</bdi></li>
+  <li>تغيير سحاب<i></i><bdi class="n">20 ₪</bdi></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap info">
+ <div><h2>ساعات الدوام</h2>السبت للخميس<br>من <bdi class="n">10</bdi> الصبح لـ <bdi class="n">7</bdi> المسا</div>
+ <div><h2>التوصيل</h2>داخل نابلس <bdi class="n">10 ₪</bdi><br>والقرى حواليها <bdi class="n">20 ₪</bdi></div>
+</div></section>
+
+<div class="end"><div class="wrap">
+ <h2>عندك صورة تصميم؟</h2>
+ <p>ابعتيها مع طولك، ومنرد عليك بالأمتار والسعر.</p>
+ <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P47"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Z" fill="none" stroke="#04210F" stroke-width="2.600" stroke-linejoin="round"/></svg>ابعتي الصورة عالواتساب</a>
+ <div class="foot">مشغل سبع غرز اسم تجريبي. هاي صفحة مثال من سهل.</div>
+</div></div>
+</main>
+<script>
+const b=[...document.querySelectorAll('.pick button')];
+b.forEach((x,i)=>x.addEventListener('click',()=>{
+  b.forEach(y=>y.setAttribute('aria-pressed',y===x));
+  document.querySelectorAll('.cut').forEach(c=>{const m=+c.dataset.m.split(',')[i];
+    c.querySelector('.need b').textContent=m;c.querySelector('.rail i').style.width=m/6*100+'%'});
+}));
+</script>
+</body>
+</html>
