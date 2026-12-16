@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بوتيك تعليقة · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لبوتيك ملابس، كل قطعة ومعها شو بيمشي عليها، وسعر الطقم والمقاسات الموجودة.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--sky:#BFDDF2;--sky2:#E3F0F9;--choc:#3A1F14;--choc2:#5A3524;--tang:#F4661B;--tang2:#FFC7A1;--white:#FFFFFF;--mute:#6E5548;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--white);color:var(--choc);font-family:Plex,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tang);outline-offset:2px}
+svg{display:block}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+bdi.n{white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.demo{background:var(--choc);color:var(--sky);font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--sky)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:21px}
+.logo svg{width:40px;height:24px}
+.ask{background:var(--choc);color:#fff;font-weight:700;font-size:14px;padding:9px 18px;border-radius:99px}
+.hero{background:var(--sky);overflow:hidden}
+.hero h1{font-size:42px;line-height:1.2;font-weight:700;padding-top:14px}
+.hero p{font-size:16.500px;margin-top:8px;max-width:310px}
+.hero svg{width:100%;height:auto;margin-top:6px}
+.hcta{background:var(--choc);padding:16px 0}
+.hcta .wrap{display:flex;gap:10px}
+.hcta a{flex:1;text-align:center;font-weight:700;font-size:16px;padding:13px 8px;border-radius:99px}
+.g{background:var(--wa);color:#04210F}
+.o{background:var(--choc2);color:#fff}
+section{padding:34px 0 0;scroll-margin-top:90px}
+h2{font-size:27px;line-height:1.3;font-weight:700}
+.sub{color:var(--mute);font-size:15px;margin-top:2px}
+.mix{display:grid;grid-template-columns:1fr 158px;gap:10px;margin-top:14px}
+.stage{background:var(--tang);border-radius:22px;grid-column:2;grid-row:1;display:flex;align-items:center;justify-content:center;min-height:318px}
+.stage svg{width:140px;height:290px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts b{font-size:15px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.row button{background:var(--sky2);border-radius:14px;padding:8px 2px 6px;font-size:13px;font-weight:600;text-align:center;line-height:1.35}
+.row button svg{width:44px;height:52px;margin:0 auto 3px}
+.row button .n{display:block;font-size:12.500px}
+.row button[aria-pressed=true]{background:var(--tang2);box-shadow:inset 0 0 0 3px var(--tang)}
+.sum{display:flex;align-items:center;justify-content:space-between;background:var(--choc);color:#fff;border-radius:22px;padding:14px 18px;margin-top:10px;font-weight:600;font-size:15px}
+.sum .n{font-size:30px;line-height:1.1}
+.look{margin-top:14px;border-radius:22px;display:grid;grid-template-columns:1fr 150px;overflow:hidden;min-height:232px}
+.look .pic{display:flex;align-items:center;justify-content:center;padding:10px 4px}
+.look .pic svg{width:142px;height:212px}
+.look .t{padding:16px 16px 14px 0}
+.look h3{font-size:21px;font-weight:700;line-height:1.3}
+.look ul{list-style:none;margin:6px 0 8px;font-size:14.500px}
+.look li{display:flex;justify-content:space-between;padding:1.500px 0}
+.look .p{display:flex;align-items:baseline;gap:8px;font-weight:600;font-size:14.500px}
+.look .p .n{font-size:27px;line-height:1.2}
+.look .p s{font-size:15px;opacity:.8;white-space:nowrap}
+.l1{background:var(--sky)}.l2{background:var(--tang2)}.l3{background:var(--choc);color:#fff}
+.new{background:var(--sky2);margin-top:34px;padding:30px 0 32px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;margin-top:14px}
+.it .ph{background:#fff;border-radius:18px;height:150px;display:flex;align-items:center;justify-content:center}
+.it .ph svg{width:112px;height:128px}
+.it .h{display:flex;justify-content:space-between;font-weight:700;font-size:15.500px;margin-top:8px}
+.sz{display:flex;gap:5px;margin-top:5px;direction:ltr;justify-content:flex-end}
+.sz i{font:600 12.500px/26px Inter,sans-serif;min-width:30px;text-align:center;border-radius:99px;background:var(--choc);color:#fff;padding:0 6px}
+.sz i.x{background:#D2E2EE;color:#5F6F7C;text-decoration:line-through}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px 14px;font-size:15px}
+.info h3{font-size:18px;font-weight:700;margin-bottom:2px}
+.end{background:var(--tang);margin-top:34px;padding:32px 0 26px;text-align:center}
+.end h2{font-size:30px}
+.end p{font-size:16px;font-weight:500;margin-top:4px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04210F;font-weight:700;font-size:19px;padding:17px;border-radius:99px;margin-top:16px}
+.big svg{width:24px;height:24px}
+.foot{font-size:13px;font-weight:500;margin-top:18px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="hang" viewBox="0 0 160 50"><path d="M80 24V18q0-4 5-6t4-7-9-5-9 6M80 24L142 44H18Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 4)"/></symbol>
+<symbol id="shirt" viewBox="0 0 160 150"><path d="M62 14L80 24 98 14 122 26 146 106 125 113 114 74 116 136H44L46 74 35 113 14 106 38 26Z" fill="var(--a)"/><path d="M62 14L80 25 69 42 54 18ZM98 14L80 25 91 42 106 18Z" fill="var(--b)"/><path d="M80 26V136M18 95L37 102M142 95L123 102" stroke="var(--b)" stroke-width="2.500" fill="none"/><g fill="var(--b)"><circle cx="86" cy="54" r="2.600"/><circle cx="86" cy="76" r="2.600"/><circle cx="86" cy="98" r="2.600"/><circle cx="86" cy="120" r="2.600"/></g></symbol>
+<symbol id="knit" viewBox="0 0 160 150"><path d="M58 14Q80 34 102 14L126 27 151 107 128 115 116 80V134H44V80L32 115 9 107 34 27Z" fill="var(--a)"/><path d="M44 122H116V134H44ZM12 97L35 105 32 115 9 107ZM148 97L125 105 128 115 151 107ZM58 14Q80 34 102 14L107 17Q80 43 53 17Z" fill="var(--b)"/><path d="M44 62H116M44 78H116M44 94H116" stroke="var(--b)" stroke-width="5"/></symbol>
+<symbol id="blouse" viewBox="0 0 160 150"><path d="M60 14L80 50 100 14 120 22Q152 46 146 94 134 103 121 96L114 68Q112 104 121 136H39Q48 104 46 68L39 96Q26 103 14 94 8 46 40 22Z" fill="var(--a)"/><path d="M80 50Q58 36 56 52T80 52Q102 36 104 52T80 50ZM77 52L66 88 75 90 81 54 88 92 97 89 84 52Z" fill="var(--b)"/><path d="M15 88Q27 97 40 90M145 88Q133 97 120 90" stroke="var(--b)" stroke-width="4" fill="none"/></symbol>
+<symbol id="blazer" viewBox="0 0 160 150"><path d="M58 8L80 66 102 8 126 20 150 110 128 117 116 72 121 146H39L44 72 32 117 10 110 34 20Z" fill="var(--a)"/><path d="M58 8L80 72 62 60 50 46 56 38 44 34 46 14ZM102 8L80 72 98 60 110 46 104 38 116 34 114 14Z" fill="var(--b)"/><path d="M80 72V146M48 110H68M92 110H112" stroke="var(--b)" stroke-width="3.500" fill="none"/><circle cx="87" cy="86" r="3.600" fill="var(--c)"/><circle cx="87" cy="104" r="3.600" fill="var(--c)"/></symbol>
+<symbol id="pants" viewBox="0 0 120 194"><path d="M34 6H86L106 188H67L60 62 53 188H14Z" fill="var(--a)"/><path d="M34 6H86L87 17H33Z" fill="var(--b)"/><path d="M42 22L34 188M78 22L86 188M60 17V62" stroke="var(--b)" stroke-width="2.500" fill="none"/></symbol>
+<symbol id="skirt" viewBox="0 0 120 194"><path d="M36 6H84L112 164Q60 182 8 164Z" fill="var(--a)"/><path d="M36 6H84L86 18H34Z" fill="var(--b)"/><path d="M44 20L28 170M54 20L48 174M66 20L72 174M76 20L92 170" stroke="var(--b)" stroke-width="2.500" fill="none"/></symbol>
+<symbol id="jeans" viewBox="0 0 120 194"><path d="M34 6H86L95 188H66L60 64 54 188H25Z" fill="var(--a)"/><path d="M34 6H86L87 17H33Z" fill="var(--b)"/><path d="M36 22Q38 38 51 38V18M84 22Q82 38 69 38V18M60 18V60M27 178H54M66 178H93" stroke="var(--c)" stroke-width="2.200" stroke-dasharray="4 2.500" fill="none"/></symbol>
+<symbol id="bag" viewBox="0 0 100 110"><path d="M28 48Q28 8 50 8T72 48" fill="none" stroke="var(--b)" stroke-width="6"/><path d="M14 44H86L94 104H6Z" fill="var(--a)"/><path d="M14 44H86L88 62Q50 84 12 62Z" fill="var(--b)"/><circle cx="50" cy="72" r="5" fill="var(--c)"/></symbol>
+<symbol id="scarf" viewBox="0 0 60 150"><path d="M12 8H34V128H12Z" fill="var(--b)"/><path d="M24 8H48V140H24Z" fill="var(--a)"/><path d="M24 112H48M24 122H48M24 30H48" stroke="var(--b)" stroke-width="4"/><path d="M27 140V149M33 140V149M39 140V149M45 140V149M15 128V137M21 128V137" stroke="var(--a)" stroke-width="2.500"/></symbol>
+</defs></svg>
+
+<header class="top" data-sticky><div class="demo">مثال من سهل · صفحة تجريبية</div><div class="wrap">
+ <div class="logo"><svg viewBox="0 0 160 60" style="color:var(--tang)" aria-hidden="true"><path d="M80 28V20q0-4 6-7t4-8-11-5-9 7M80 28L148 54H12Z" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 3)"/></svg>بوتيك تعليقة</div>
+ <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P48">اطلبي</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <h1>شو بيمشي معها؟</h1>
+ <p>كل قطعة عنا معها لبستها. شوفي الطقم كامل وسعره قبل ما تطلبي.</p>
+</div>
+ <svg viewBox="0 0 375 300" aria-hidden="true">
+  <rect x="0" y="18" width="375" height="9" fill="#3A1F14"/>
+  <g style="color:#3A1F14">
+   <use href="#hang" x="222" y="12" width="140" height="44"/><use href="#hang" x="110" y="12" width="140" height="44"/><use href="#hang" x="0" y="12" width="140" height="44"/>
+  </g>
+  <use href="#skirt" x="234" y="132" width="116" height="188" style="--a:#3A1F14;--b:#5A3524"/>
+  <use href="#blouse" x="212" y="36" width="160" height="150" style="--a:#fff;--b:#F4661B"/>
+  <use href="#pants" x="122" y="136" width="116" height="188" style="--a:#E3F0F9;--b:#8FB9D6"/>
+  <use href="#blazer" x="100" y="36" width="160" height="150" style="--a:#F4661B;--b:#C94B0B;--c:#3A1F14"/>
+  <use href="#jeans" x="12" y="132" width="116" height="188" style="--a:#3E6E96;--b:#2C5376;--c:#FFC7A1"/>
+  <use href="#knit" x="-10" y="36" width="160" height="150" style="--a:#5A3524;--b:#FFC7A1"/>
+ </svg>
+</div>
+<div class="hcta"><div class="wrap"><a class="g" href="https://adhamabuallan.github.io/sahl/wa/?c=P48">اطلبي عالواتساب</a><a class="o" href="#mix">ركّبي طقمك</a></div></div>
+
+<section id="mix"><div class="wrap">
+ <h2>ركّبي طقمك</h2>
+ <div class="sub">غيّري القطع، والمجموع بيتغير لحاله</div>
+ <div class="mix">
+  <div class="stage"><svg viewBox="0 0 160 320" aria-hidden="true"><use href="#hang" x="18" y="0" width="124" height="39" style="color:#3A1F14"/><use id="sb" href="#skirt" x="16" y="122" width="128" height="196" style="--a:#3A1F14;--b:#6B4230;--c:#FFC7A1"/><use id="st" href="#knit" x="0" y="20" width="160" height="150" style="--a:#E3F0F9;--b:#7FB2D6"/></svg></div>
+  <div class="opts">
+   <b>من فوق</b>
+   <div class="row" data-k="st">
+    <button aria-pressed="false" data-p="90"><svg viewBox="0 0 160 150" aria-hidden="true"><use href="#shirt" style="--a:#fff;--b:#8FB9D6"/></svg>قميص<span class="n">90 ₪</span></button>
+    <button aria-pressed="true" data-p="110"><svg viewBox="0 0 160 150" aria-hidden="true"><use href="#knit" style="--a:#E3F0F9;--b:#7FB2D6"/></svg>كنزة<span class="n">110 ₪</span></button>
+    <button aria-pressed="false" data-p="100"><svg viewBox="0 0 160 150" aria-hidden="true"><use href="#blouse" style="--a:#FFC7A1;--b:#C94B0B"/></svg>بلوزة<span class="n">100 ₪</span></button>
+   </div>
+   <b style="margin-top:8px">من تحت</b>
+   <div class="row" data-k="sb">
+    <button aria-pressed="false" data-p="130"><svg viewBox="0 0 120 194" aria-hidden="true"><use href="#pants" style="--a:#C9A98F;--b:#8A6248"/></svg>بنطلون<span class="n">130 ₪</span></button>
+    <button aria-pressed="true" data-p="120"><svg viewBox="0 0 120 194" aria-hidden="true"><use href="#skirt" style="--a:#3A1F14;--b:#6B4230"/></svg>تنورة<span class="n">120 ₪</span></button>
+    <button aria-pressed="false" data-p="140"><svg viewBox="0 0 120 194" aria-hidden="true"><use href="#jeans" style="--a:#3E6E96;--b:#2C5376;--c:#FFC7A1"/></svg>جينز<span class="n">140 ₪</span></button>
+   </div>
+  </div>
+ </div>
+ <div class="sum" aria-live="polite"><span id="nm">كنزة مع تنورة</span><bdi class="n" id="tot">230 ₪</bdi></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>أطقم جاهزة</h2>
+ <div class="sub">الطقم كامل أرخص من القطع لحالها</div>
+ <div class="look l1">
+  <div class="t"><h3>طقم الدوام</h3><ul><li>جاكيت رسمي<bdi class="n">220 ₪</bdi></li><li>قميص أبيض<bdi class="n">90 ₪</bdi></li><li>بنطلون واسع<bdi class="n">130 ₪</bdi></li></ul><div class="p"><bdi class="n">390 ₪</bdi><s><bdi>440 ₪</bdi></s></div></div>
+  <div class="pic"><svg viewBox="0 0 180 270" aria-hidden="true"><use href="#pants" x="80" y="84" width="112" height="180" style="--a:#3A1F14;--b:#6B4230"/><use href="#shirt" x="62" y="0" width="122" height="114" style="--a:#fff;--b:#8FB9D6"/><use href="#blazer" x="-8" y="76" width="146" height="137" style="--a:#F4661B;--b:#C94B0B;--c:#3A1F14"/></svg></div>
+ </div>
+ <div class="look l2">
+  <div class="t"><h3>طقم الجامعة</h3><ul><li>كنزة مقلمة<bdi class="n">110 ₪</bdi></li><li>جينز مستقيم<bdi class="n">140 ₪</bdi></li><li>شنطة يد<bdi class="n">80 ₪</bdi></li></ul><div class="p"><bdi class="n">295 ₪</bdi><s><bdi>330 ₪</bdi></s></div></div>
+  <div class="pic"><svg viewBox="0 0 180 270" aria-hidden="true"><use href="#jeans" x="72" y="78" width="118" height="190" style="--a:#3E6E96;--b:#2C5376;--c:#FFC7A1"/><use href="#knit" x="0" y="0" width="150" height="140" style="--a:#fff;--b:#3A1F14"/><use href="#bag" x="4" y="158" width="86" height="95" style="--a:#F4661B;--b:#C94B0B;--c:#FFC7A1"/></svg></div>
+ </div>
+ <div class="look l3">
+  <div class="t"><h3>طقم العزايم</h3><ul><li>بلوزة ساتان<bdi class="n">100 ₪</bdi></li><li>تنورة كسرات<bdi class="n">120 ₪</bdi></li><li>شال ناعم<bdi class="n">35 ₪</bdi></li></ul><div class="p"><bdi class="n">230 ₪</bdi><s><bdi>255 ₪</bdi></s></div></div>
+  <div class="pic"><svg viewBox="0 0 180 270" aria-hidden="true"><use href="#skirt" x="66" y="92" width="112" height="180" style="--a:#BFDDF2;--b:#7FB2D6"/><use href="#blouse" x="36" y="0" width="146" height="137" style="--a:#FFC7A1;--b:#F4661B"/><use href="#scarf" x="2" y="92" width="64" height="160" style="--a:#F4661B;--b:#C94B0B"/></svg></div>
+ </div>
+</div></section>
+
+<div class="new"><div class="wrap">
+ <h2>نزل هالأسبوع</h2>
+ <div class="sub">المقاس المشطوب خلص</div>
+ <div class="grid">
+  <div class="it"><div class="ph"><svg viewBox="0 0 160 150" aria-hidden="true"><use href="#blazer" style="--a:#3A1F14;--b:#6B4230;--c:#FFC7A1"/></svg></div><div class="h">جاكيت بني<bdi class="n">220 ₪</bdi></div><div class="sz"><i>S</i><i>M</i><i class="x">L</i><i>XL</i></div></div>
+  <div class="it"><div class="ph"><svg viewBox="0 0 160 150" aria-hidden="true"><use href="#shirt" style="--a:#BFDDF2;--b:#5F9CC6"/></svg></div><div class="h">قميص سماوي<bdi class="n">90 ₪</bdi></div><div class="sz"><i>S</i><i>M</i><i>L</i><i>XL</i></div></div>
+  <div class="it"><div class="ph"><svg viewBox="0 0 120 194" aria-hidden="true"><use href="#skirt" style="--a:#F4661B;--b:#C94B0B"/></svg></div><div class="h">تنورة برتقالي<bdi class="n">120 ₪</bdi></div><div class="sz"><i class="x">S</i><i>M</i><i>L</i><i>XL</i></div></div>
+  <div class="it"><div class="ph"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#bag" style="--a:#5A3524;--b:#3A1F14;--c:#F4661B"/></svg></div><div class="h">شنطة يد<bdi class="n">80 ₪</bdi></div><div class="sz"><i style="font-family:Plex">قياس واحد</i></div></div>
+ </div>
+</div></div>
+
+<section><div class="wrap info">
+ <div><h3>التبديل</h3>خلال <bdi class="n">3</bdi> أيام، والتكت عالقطعة</div>
+ <div><h3>التوصيل</h3>رام الله والبيرة <bdi class="n">15 ₪</bdi><br>باقي الضفة <bdi class="n">25 ₪</bdi></div>
+ <div style="grid-column:1/-1"><h3>ساعات الدوام</h3>السبت للخميس، من <bdi class="n">10</bdi> الصبح لـ <bdi class="n">8</bdi> المسا</div>
+</div></section>
+
+<div class="end"><div class="wrap">
+ <h2>عجبك طقم؟</h2>
+ <p>ابعتيلنا اسمه ومقاسك، ومنجهزلك إياه.</p>
+ <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P48"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Z" fill="none" stroke="#04210F" stroke-width="2.600" stroke-linejoin="round"/></svg>اطلبي الطقم عالواتساب</a>
+ <div class="foot">بوتيك تعليقة اسم تجريبي. هاي صفحة مثال من سهل.</div>
+</div></div>
+</main>
+<script>
+const sel={};
+document.querySelectorAll('.row').forEach(r=>{
+  const k=r.dataset.k,bs=[...r.querySelectorAll('button')];
+  const set=b=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const u=b.querySelector('use'),t=document.getElementById(k);
+    t.setAttribute('href',u.getAttribute('href'));t.setAttribute('style',u.getAttribute('style'));
+    sel[k]={p:+b.dataset.p,n:b.childNodes[1].textContent.trim()};
+    if(sel.st&&sel.sb){tot.textContent=sel.st.p+sel.sb.p+' ₪';nm.textContent=sel.st.n+' مع '+sel.sb.n}};
+  bs.forEach(b=>b.addEventListener('click',()=>set(b)));
+  set(bs.find(b=>b.getAttribute('aria-pressed')==='true'));
+});
+</script>
+</body>
+</html>

@@ -272,7 +272,9 @@
    "key": "boutique",
    "ar": "بوتيك ملابس",
    "brief": "clothing boutique: new arrivals, order on WhatsApp",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-16",
+   "code": "P48"
   },
   {
    "key": "kidswear",
