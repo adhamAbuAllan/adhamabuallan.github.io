@@ -280,7 +280,9 @@
    "key": "kidswear",
    "ar": "ملابس أطفال",
    "brief": "kids clothing store: collections, delivery",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-17",
+   "code": "P49"
   },
   {
    "key": "gifts",

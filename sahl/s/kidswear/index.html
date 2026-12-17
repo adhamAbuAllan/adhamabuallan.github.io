@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نطّة لملابس الأطفال · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمحل ملابس أطفال، الأم بتعرف المقاس من عمر ابنها، وبتشوف السعر لكل مقاس وشروط التبديل.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--pink:#FF9FC6;--pink2:#FFD3E4;--pine:#0C4433;--pine2:#17634B;--red:#E5301F;--mint:#CDEFD9;--white:#FFFFFF;--mute:#4A6A5E;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--white);color:var(--pine);font-family:Plex,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+svg{display:block}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+bdi{white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.demo{background:var(--pine);color:var(--pink2);font-size:13px;font-weight:600;text-align:center;padding:7px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--pink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:25px}
+.logo svg{width:40px;height:34px}
+.ask{background:var(--pine);color:#fff;font-weight:700;font-size:14px;padding:9px 18px;border-radius:12px}
+.hero{background:var(--pink);overflow:hidden}
+.hero h1{font-size:40px;line-height:1.2;font-weight:700;padding-top:14px}
+.hero p{font-size:17px;font-weight:500;margin-top:8px;max-width:330px}
+.door{position:relative;margin-top:14px}
+.door svg{width:100%;height:auto}
+#kid{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+#mark{transition:transform .35s ease-out}
+.pick{background:var(--pine);color:#fff;padding:20px 0 24px}
+.pick b{font-size:16px;display:block}
+.ages{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:8px 0 16px}
+.ages button{height:46px;border-radius:12px;background:var(--pine2);color:#fff;font:800 18px Inter,sans-serif}
+.ages button[aria-pressed=true]{background:var(--pink);color:var(--pine)}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.fit button{min-height:46px;border-radius:12px;background:var(--pine2);color:#fff;font-weight:600;font-size:15px}
+.fit button[aria-pressed=true]{background:var(--pink);color:var(--pine)}
+.res{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.res span{font-size:18px;font-weight:600}
+.res .n{font-size:54px;line-height:1;color:var(--pink)}
+.pick a{display:block;background:var(--wa);color:#04210F;text-align:center;font-weight:700;font-size:17px;padding:14px;border-radius:14px;margin-top:16px}
+section{padding:36px 0 0}
+h2{font-size:28px;line-height:1.3;font-weight:700}
+.sub{color:var(--mute);font-size:15.500px;margin-top:2px}
+.p{display:grid;grid-template-columns:132px 1fr;margin-top:14px;border-radius:24px;overflow:hidden;min-height:170px}
+.p:nth-of-type(even){grid-template-columns:1fr 132px}
+.p:nth-of-type(even) .ph{order:2}
+.ph{display:flex;align-items:center;justify-content:center}
+.ph svg{width:118px;height:136px}
+.tx{padding:16px}
+.tx h3{font-size:20px;font-weight:700;line-height:1.3}
+.tx p{font-size:14.500px;margin-bottom:8px}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:4px}
+.pr div{font-size:12.500px;font-weight:600}
+.pr .n{display:block;font-size:18px;line-height:1.3}
+.a{background:var(--mint)}.b{background:var(--pink2)}.c{background:var(--pine);color:#fff}.d{background:#FFE0DA}
+.pack{background:var(--red);color:#fff;margin-top:36px;padding:30px 0}
+.pack .row{display:flex;justify-content:space-between;margin:16px -4px 12px}
+.pack .row svg{width:20%;height:auto}
+.pack .sum{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;font-weight:500;font-size:15.500px}
+.pack .sum .n{font-size:40px;line-height:1.1}
+.pack s{font-size:16px}
+.sw{list-style:none;margin-top:14px}
+.sw li{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;padding:12px 0}
+.sw li+li{border-top:2px solid var(--pink2)}
+.sw svg{width:92px;height:68px}
+.sw h3{font-size:18px;font-weight:700}
+.sw p{font-size:15px;color:var(--mute)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;font-size:15.500px}
+.info h3{font-size:18px;font-weight:700;margin-bottom:2px}
+.end{background:var(--pink);margin-top:36px;padding:32px 0 24px;text-align:center}
+.end h2{font-size:30px}
+.end p{font-size:16px;font-weight:500;margin-top:4px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04210F;font-weight:700;font-size:19px;padding:17px;border-radius:16px;margin-top:16px}
+.big svg{width:24px;height:24px}
+.foot{font-size:13px;font-weight:500;margin-top:18px}
+@media (prefers-reduced-motion:reduce){#kid,#mark{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="hood" viewBox="0 0 140 160"><circle cx="44" cy="17" r="13" fill="var(--a)"/><circle cx="96" cy="17" r="13" fill="var(--a)"/><circle cx="44" cy="17" r="6" fill="var(--b)"/><circle cx="96" cy="17" r="6" fill="var(--b)"/><path d="M34 50Q32 10 70 10T106 50L122 62 138 118 116 126 108 96V152H32V96L24 126 2 118 18 62Z" fill="var(--a)"/><path d="M48 50Q46 26 70 26T92 50Q70 66 48 50Z" fill="var(--b)"/><path d="M32 142H108V152H32ZM4 111L26 118 24 126 2 118ZM136 111L114 118 116 126 138 118Z" fill="var(--b)"/><path d="M46 138L52 108H88L94 138Z" fill="none" stroke="var(--b)" stroke-width="4" stroke-linejoin="round"/><path d="M60 60V82M80 60V82" stroke="var(--b)" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="puff" viewBox="0 0 140 160"><path d="M50 14H90L92 26 116 34Q134 70 138 120L114 126 110 100V150H30V100L26 126 2 120Q6 70 24 34L48 26Z" fill="var(--a)"/><path d="M50 14H90L92 30Q70 40 48 30Z" fill="var(--b)"/><path d="M31 56Q70 66 109 56M30 80Q70 90 110 80M30 104Q70 114 110 104M30 128Q70 138 110 128M13 62Q22 68 31 64M7 88Q16 96 28 92M127 62Q118 68 109 64M133 88Q124 96 112 92" fill="none" stroke="var(--b)" stroke-width="4" stroke-linecap="round"/><path d="M70 36V150" stroke="var(--c)" stroke-width="5"/><rect x="66" y="40" width="8" height="15" rx="3" fill="var(--c)"/></symbol>
+<symbol id="pj" viewBox="0 0 140 160"><path d="M50 8Q70 22 90 8L108 16 138 78 120 87 104 54V88H36V54L20 87 2 78 32 16Z" fill="var(--a)"/><path d="M38 92H102L108 154H77L70 114 63 154H32Z" fill="var(--a)"/><path d="M50 8Q70 22 90 8L93 10Q70 30 47 10ZM38 92H102L103 100H37ZM33 146H65L63 154H32ZM75 146H107L108 154H77ZM2 78L20 87 23 80 6 71ZM138 78L120 87 117 80 134 71Z" fill="var(--b)"/><g fill="var(--c)"><path id="s1" d="M56 34l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/><path d="M86 58l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/><path d="M50 112l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1Z"/><path d="M92 122l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1Z"/></g></symbol>
+<symbol id="jog" viewBox="0 0 140 160"><path d="M38 8H102L114 150H80L70 62 60 150H26Z" fill="var(--a)"/><path d="M38 8H102L103 22H37ZM27 138H61L60 150H26ZM79 138H113L114 150H80Z" fill="var(--b)"/><path d="M64 22V42M76 22V38" stroke="var(--c)" stroke-width="4" stroke-linecap="round"/><rect x="37" y="84" width="22" height="20" rx="3" fill="var(--c)" transform="rotate(-6 48 94)"/><path d="M38 36Q50 44 46 58M102 36Q90 44 94 58" fill="none" stroke="var(--b)" stroke-width="4"/></symbol>
+<symbol id="set" viewBox="0 0 120 220"><path d="M40 52H80L100 64 116 112 98 118 90 96V120H30V96L22 118 4 112 20 64Z" fill="var(--c)"/><path d="M24 78L34 82M18 92L30 96M96 78L86 82M102 92L90 96" stroke="var(--b)" stroke-width="5"/><path d="M36 34Q36 10 60 10T84 34Z" fill="var(--b)"/><path d="M34 32H86V45H34Z" fill="var(--c)"/><circle cx="60" cy="10" r="8" fill="var(--c)"/><path d="M36 46H84Q88 56 80 62H40Q32 56 36 46Z" fill="var(--b)"/><path d="M40 80H80V112H92L98 198H66L60 146 54 198H22L28 112H40Z" fill="var(--a)"/><path d="M42 82L36 54M78 82L84 54" stroke="var(--a)" stroke-width="9"/><circle cx="43" cy="85" r="4.500" fill="var(--b)"/><circle cx="77" cy="85" r="4.500" fill="var(--b)"/><path d="M50 92H70V106Q60 112 50 106Z" fill="none" stroke="var(--c)" stroke-width="3"/><path d="M23 188H55L54 198H22ZM65 188H97L98 198H66Z" fill="var(--c)"/><path d="M20 200H55V216H12Q10 204 20 200ZM65 200H100Q110 204 108 216H65Z" fill="var(--b)"/></symbol>
+</defs></svg>
+
+<header class="top" data-sticky><div class="demo">مثال من سهل · صفحة تجريبية</div><div class="wrap">
+ <div class="logo"><svg viewBox="0 0 80 68" aria-hidden="true"><path d="M6 60Q20 6 36 58 48 22 58 36" fill="none" stroke="#0C4433" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="18" r="13" fill="#E5301F"/></svg>نطّة</div>
+ <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P49">اطلبي</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <h1>كبر كمان مقاس؟</h1>
+ <p>اختاري عمره، ومنقلك شو مقاسه قبل ما تطلبي.</p>
+</div>
+<div class="door"><svg viewBox="0 0 375 300" aria-hidden="true">
+ <rect x="0" y="280" width="375" height="20" fill="#0C4433"/>
+ <rect x="40" y="0" width="186" height="280" fill="#FFD3E4"/><rect x="60" y="0" width="146" height="112" fill="#FFBBD6"/><rect x="60" y="130" width="146" height="130" fill="#FFBBD6"/><circle cx="54" cy="150" r="7" fill="#E5301F"/>
+ <rect x="226" y="0" width="64" height="280" fill="#fff"/>
+ <g id="marks"></g>
+ <g id="mark"><path d="M96 0H290" stroke="#E5301F" stroke-width="4"/><path d="M290 0L304 -17H362V17H304Z" fill="#E5301F"/><text id="mt" x="333" y="8" text-anchor="middle" font-family="Inter" font-weight="800" font-size="23" fill="#fff">110</text></g>
+ <g id="kid"><use href="#set" x="-60" y="-216" width="120" height="220" style="--a:#17634B;--b:#E5301F;--c:#fff"/></g>
+</svg></div></div>
+<div class="pick"><div class="wrap">
+ <b id="al">كم عمره؟</b>
+ <div class="ages" role="group" aria-labelledby="al"><button>2</button><button>3</button><button aria-pressed="true">4</button><button>5</button><button>6</button><button>7</button><button>8</button></div>
+ <b id="fl">كيف بدك اللبسة؟</b>
+ <div class="fit" role="group" aria-labelledby="fl"><button aria-pressed="false" data-u="0">على قدّه هسا</button><button aria-pressed="true" data-u="1">يلبسها السنة الجاي</button></div>
+ <div class="res" aria-live="polite"><span>اطلبي مقاس</span><bdi class="n" id="sz">110</bdi></div>
+ <a href="https://adhamabuallan.github.io/sahl/wa/?c=P49">ابعتيلنا المقاس عالواتساب</a>
+</div></div>
+
+<section><div class="wrap">
+ <h2>لبس الشتا</h2>
+ <div class="sub">السعر حسب العمر، مكتوب تحت كل قطعة</div>
+ <div class="p a"><div class="ph"><svg viewBox="0 0 140 160" aria-hidden="true"><use href="#puff" style="--a:#E5301F;--b:#B51F10;--c:#fff"/></svg></div><div class="tx"><h3>جاكيت منفوخ</h3><p>مبطّن وما بيدخله مي</p><div class="pr"><div>2 لـ 3<bdi class="n">120 ₪</bdi></div><div>4 لـ 6<bdi class="n">135 ₪</bdi></div><div>7 لـ 8<bdi class="n">150 ₪</bdi></div></div></div></div>
+ <div class="p b"><div class="ph"><svg viewBox="0 0 140 160" aria-hidden="true"><use href="#hood" style="--a:#17634B;--b:#CDEFD9"/></svg></div><div class="tx"><h3>كنزة الدبدوب</h3><p>قطن من جوا، وطاقيتها بدينتين</p><div class="pr"><div>2 لـ 3<bdi class="n">65 ₪</bdi></div><div>4 لـ 6<bdi class="n">70 ₪</bdi></div><div>7 لـ 8<bdi class="n">80 ₪</bdi></div></div></div></div>
+ <div class="p c"><div class="ph"><svg viewBox="0 0 140 160" aria-hidden="true"><use href="#pj" style="--a:#FF9FC6;--b:#E5301F;--c:#fff"/></svg></div><div class="tx"><h3>بيجاما النجوم</h3><p>قطعتين، ناعمة عالجلد</p><div class="pr"><div>2 لـ 3<bdi class="n">55 ₪</bdi></div><div>4 لـ 6<bdi class="n">60 ₪</bdi></div><div>7 لـ 8<bdi class="n">65 ₪</bdi></div></div></div></div>
+ <div class="p d"><div class="ph"><svg viewBox="0 0 140 160" aria-hidden="true"><use href="#jog" style="--a:#0C4433;--b:#FF9FC6;--c:#FF9FC6"/></svg></div><div class="tx"><h3>بنطلون الركض</h3><p>خصره بيشد، وركبته مقوّاية</p><div class="pr"><div>2 لـ 3<bdi class="n">50 ₪</bdi></div><div>4 لـ 6<bdi class="n">55 ₪</bdi></div><div>7 لـ 8<bdi class="n">60 ₪</bdi></div></div></div></div>
+</div></section>
+
+<div class="pack"><div class="wrap">
+ <h2>رزمة الروضة</h2>
+ <div>3 كنزات وبنطلونين، لعمر 4 لـ 6</div>
+ <div class="row" aria-hidden="true"><svg viewBox="0 0 140 160"><use href="#hood" style="--a:#FF9FC6;--b:#0C4433"/></svg><svg viewBox="0 0 140 160"><use href="#hood" style="--a:#CDEFD9;--b:#17634B"/></svg><svg viewBox="0 0 140 160"><use href="#hood" style="--a:#0C4433;--b:#FF9FC6"/></svg><svg viewBox="0 0 140 160"><use href="#jog" style="--a:#0C4433;--b:#CDEFD9;--c:#CDEFD9"/></svg><svg viewBox="0 0 140 160"><use href="#jog" style="--a:#FFD3E4;--b:#0C4433;--c:#0C4433"/></svg></div>
+ <div class="sum"><span>بدل <s><bdi>320 ₪</bdi></s><br>والألوان إنتي بتختاريها</span><bdi class="n">280 ₪</bdi></div>
+</div></div>
+
+<section><div class="wrap">
+ <h2>طلع صغير عليه؟</h2>
+ <div class="sub">التبديل عنا بدون ما تطلعي من البيت</div>
+ <ul class="sw">
+  <li><svg viewBox="0 0 92 68" aria-hidden="true"><rect width="92" height="68" rx="16" fill="#CDEFD9"/><path d="M18 14H60Q68 14 68 22V36Q68 44 60 44H34L22 54V44H18Q12 44 12 36V22Q12 14 18 14Z" fill="#17634B"/><path d="M24 25H56M24 34H44" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><h3>ابعتيلنا رسالة</h3><p>اسم القطعة والمقاس اللي بدك إياه</p></div></li>
+  <li><svg viewBox="0 0 92 68" aria-hidden="true"><rect width="92" height="68" rx="16" fill="#FF9FC6"/><path d="M14 18H54V48H14ZM54 28H68L78 38V48H54Z" fill="#E5301F"/><circle cx="28" cy="50" r="7" fill="#0C4433"/><circle cx="64" cy="50" r="7" fill="#0C4433"/></svg><div><h3>منجيبلك المقاس الجديد</h3><p>والقديمة بتعطيها للسواق بنفس الوقت</p></div></li>
+  <li><svg viewBox="0 0 92 68" aria-hidden="true"><rect width="92" height="68" rx="16" fill="#0C4433"/><rect x="26" y="14" width="40" height="42" rx="6" fill="#fff"/><path d="M26 26H66" stroke="#E5301F" stroke-width="8"/><text x="46" y="50" text-anchor="middle" font-family="Inter" font-weight="800" font-size="19" fill="#0C4433">7</text></svg><div><h3>معك 7 أيام</h3><p>أول تبديل علينا، والتكت عالقطعة</p></div></li>
+ </ul>
+</div></section>
+
+<section style="padding-top:26px"><div class="wrap info">
+ <div><h3>التوصيل</h3>نابلس <bdi class="n">15 ₪</bdi><br>باقي الضفة <bdi class="n">25 ₪</bdi></div>
+ <div><h3>ساعات الدوام</h3>السبت للخميس<br>من <bdi class="n">10</bdi> الصبح لـ <bdi class="n">8</bdi> المسا</div>
+</div></section>
+
+<div class="end"><div class="wrap">
+ <h2>قوليلنا عمره وبس</h2>
+ <p>منجهزلك القطع بمقاسه، ومنوصلها لعندك.</p>
+ <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P49"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Z" fill="none" stroke="#04210F" stroke-width="2.600" stroke-linejoin="round"/></svg>اطلبي عالواتساب</a>
+ <div class="foot">نطّة اسم تجريبي. هاي صفحة مثال من سهل.</div>
+</div></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),S=[92,98,104,110,116,122,128,134];
+const y=c=>280-(c-30)*2.36;let age=4,up=1;
+let m='';for(let c=86;c<=136;c+=2){const b=S.includes(c);m+=`<path d="M226 ${y(c)}H${b?252:238}" stroke="#0C4433" stroke-width="${b?3:1.500}"/>`+(b?`<text data-c="${c}" x="284" y="${y(c)+5}" text-anchor="end" direction="ltr" font-family="Inter" font-weight="600" font-size="13" fill="#0C4433">${c}</text>`:'')}
+$('marks').innerHTML=m;
+function draw(){const c=S[age-2+up];$('sz').textContent=$('mt').textContent=c;document.querySelectorAll("[data-c]").forEach(t=>t.style.opacity=t.dataset.c==c?0:1);
+ $('mark').setAttribute('transform',`translate(0 ${y(c)})`);
+ $('kid').setAttribute('transform',`translate(146 280) scale(${(280-y(S[age-2]))/214})`);}
+const grp=(q,f)=>{const b=[...document.querySelectorAll(q)];b.forEach(x=>x.onclick=()=>{b.forEach(z=>z.setAttribute('aria-pressed',z===x));f(x);draw()})};
+grp('.ages button',b=>age=+b.textContent);grp('.fit button',b=>up=+b.dataset.u);draw();
+</script>
+</body>
+</html>
