@@ -288,7 +288,9 @@
    "key": "gifts",
    "ar": "محل هدايا",
    "brief": "gift shop: gift boxes, custom orders, delivery",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-18",
+   "code": "P50"
   },
   {
    "key": "oliveoil",

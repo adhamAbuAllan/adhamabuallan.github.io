@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>لفّة للهدايا · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمحل هدايا، الزبون بيختار المبلغ والمناسبة وبيشوف العلب اللي على قد ميزانيته، ومنوصل الهدية لصاحبها.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--plum:#3B1236;--plum2:#58204F;--cream:#FFF4E6;--paper:#FFFBF5;--gold:#F2B33D;--coral:#FF6B5A;--teal:#1F8A84;--mute:#7A5A72;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--plum);font-family:Plex,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+svg{display:block}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+bdi{white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.demo{background:var(--gold);color:var(--plum);font-size:13px;font-weight:700;text-align:center;padding:6px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--plum);color:var(--cream)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:24px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--coral);position:relative;display:block}
+.logo i:before{content:"";position:absolute;inset:0 12px;background:var(--gold)}
+.logo i:after{content:"";position:absolute;inset:12px 0;background:var(--gold)}
+.logo small{font-size:13px;font-weight:500;opacity:.8;margin-inline-start:2px}
+.ask{background:var(--gold);color:var(--plum);font-weight:700;font-size:14px;padding:9px 18px;border-radius:999px}
+
+.hero{background:var(--plum);color:var(--cream);overflow:hidden;padding:18px 0 0}
+.hero h1{font-size:38px;line-height:1.2;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:16px;margin-top:10px;opacity:.9;max-width:340px}
+.stage{position:relative;height:230px;margin-top:10px}
+.gift{position:absolute;bottom:0;border-radius:10px 10px 4px 4px}
+.gift .lid{position:absolute;left:-8px;right:-8px;top:-22px;height:26px;border-radius:7px;background:inherit;filter:brightness(1.12)}
+.gift:before{content:"";position:absolute;top:-22px;bottom:0;left:50%;width:16px;margin-left:-8px;background:var(--rb)}
+.gift .bow{position:absolute;top:-52px;left:50%;width:64px;margin-left:-32px;height:34px}
+.gift .bow:before,.gift .bow:after{content:"";position:absolute;top:0;width:30px;height:30px;border:8px solid var(--rb);border-radius:50% 50% 0 50%}
+.gift .bow:before{left:0;transform:rotate(-20deg)}
+.gift .bow:after{right:0;border-radius:50% 50% 50% 0;transform:rotate(20deg)}
+.g1{right:24px;width:140px;height:120px;background:var(--coral);--rb:var(--gold)}
+.g2{left:30px;width:110px;height:90px;background:var(--teal);--rb:var(--cream)}
+.g3{left:150px;width:70px;height:56px;background:var(--gold);--rb:var(--plum2)}
+.spark{position:absolute;width:10px;height:10px;background:var(--gold);transform:rotate(45deg);border-radius:2px}
+.floor{position:absolute;bottom:0;left:-16px;right:-16px;height:12px;background:var(--plum2)}
+
+.budget{background:var(--cream);padding:22px 0 18px}
+.budget h2,.sec h2{font-size:24px;font-weight:700;line-height:1.3}
+.budget p{color:var(--mute);font-size:14px;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{height:44px;padding:0 16px;border-radius:999px;background:#fff;border:2px solid #EBD9C6;font-weight:700;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:var(--gold)}
+.occ{display:flex;gap:6px;overflow:hidden;margin-top:12px}
+.occ span{flex:none;font-size:13px;font-weight:600;padding:5px 12px;border-radius:8px;background:#F7E3CF}
+
+.sec{padding:24px 0}
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:#fff;border-radius:18px;padding:10px 10px 12px;box-shadow:0 2px 0 #EBD9C6;transition:opacity .3s,transform .3s}
+.box.off{opacity:.25;transform:scale(.96)}
+.art{height:92px;border-radius:12px;position:relative;overflow:hidden}
+.art:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:12px;margin-left:-6px;background:rgba(255,255,255,.55)}
+.art:after{content:"";position:absolute;top:50%;left:0;right:0;height:12px;margin-top:-6px;background:rgba(255,255,255,.55)}
+.art i{position:absolute;width:34px;height:34px;border-radius:50%;top:50%;left:50%;margin:-17px 0 0 -17px;background:rgba(255,255,255,.9);z-index:1}
+.a1{background:linear-gradient(135deg,#8A5A3B,#C48B5E)}
+.a2{background:linear-gradient(135deg,var(--coral),#FF9F7A)}
+.a3{background:linear-gradient(135deg,#9FD3E0,#E7F4F7)}
+.a4{background:linear-gradient(135deg,var(--teal),#56B7A6)}
+.a5{background:linear-gradient(135deg,var(--plum2),#B04D8E)}
+.a6{background:linear-gradient(135deg,var(--gold),#F7D27E)}
+.box h3{font-size:16px;font-weight:700;margin-top:8px;line-height:1.3}
+.box ul{list-style:none;font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.45}
+.box .pr{display:flex;align-items:baseline;justify-content:space-between;margin-top:8px}
+.box .pr b{font-size:21px}
+.box .pr span{font-size:12px;font-weight:700;color:var(--teal)}
+
+.adds{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.adds div{background:var(--cream);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:6px}
+.adds b{color:var(--coral)}
+
+.card{background:var(--plum);color:var(--cream);border-radius:22px;padding:20px;margin-top:6px;position:relative;overflow:hidden}
+.card h2{font-size:22px}
+.card p{font-size:14px;opacity:.85;margin-top:4px}
+.note{background:var(--paper);color:var(--plum);border-radius:6px;padding:16px 18px;margin-top:14px;transform:rotate(-2deg);box-shadow:0 8px 0 rgba(0,0,0,.18);font-size:19px;font-weight:600;line-height:1.5;border-top:6px solid var(--coral)}
+.note small{display:block;font-size:13px;color:var(--mute);margin-top:6px;font-weight:500}
+.surprise{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:14px;font-weight:600}
+.surprise i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--gold);position:relative}
+.surprise i:after{content:"؟";position:absolute;inset:0;display:grid;place-items:center;color:var(--plum);font-style:normal;font-weight:700;font-size:20px}
+
+.del{margin-top:14px;border-radius:18px;overflow:hidden;border:2px solid #EBD9C6;background:#fff}
+.del div{display:flex;justify-content:space-between;padding:12px 14px;font-size:15px;font-weight:600;border-top:1px solid #F2E6D8}
+.del div:first-child{border-top:0}
+.del b{color:var(--plum2)}
+.fast{margin-top:10px;background:var(--teal);color:#fff;border-radius:14px;padding:12px 14px;font-size:15px;font-weight:600}
+
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.info div{background:var(--cream);border-radius:14px;padding:12px;font-size:14px}
+.info b{display:block;font-size:15px;margin-bottom:2px}
+.cta{padding:8px 0 28px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04210F;font-size:20px;font-weight:700;height:62px;border-radius:18px;box-shadow:0 6px 0 #179A48}
+.big svg{width:26px;height:26px}
+.cta p{text-align:center;color:var(--mute);font-size:13px;margin-top:12px}
+footer{background:var(--plum);color:var(--cream);text-align:center;font-size:12.5px;padding:14px 16px;opacity:.95}
+</style>
+</head>
+<body>
+<header class="top" data-sticky><div class="demo">مثال من سهل · صفحة تجريبية</div><div class="wrap">
+ <div class="logo"><i></i>لفّة<small>للهدايا</small></div>
+ <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P50">اطلب هدية</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <h1>هدية حلوة، <em>على قد ميزانيتك</em></h1>
+ <p>اختار المبلغ والمناسبة، منجهّز العلبة ومنوصلها لباب صاحب الهدية.</p>
+ <div class="stage" aria-hidden="true">
+  <span class="spark" style="top:18px;right:40px"></span><span class="spark" style="top:60px;left:60px;background:var(--coral)"></span><span class="spark" style="top:30px;left:200px;width:7px;height:7px"></span>
+  <div class="gift g1"><span class="lid"></span><span class="bow"></span></div>
+  <div class="gift g2"><span class="lid"></span><span class="bow"></span></div>
+  <div class="gift g3"><span class="lid"></span></div>
+  <div class="floor"></div>
+ </div>
+</div></section>
+
+<section class="budget"><div class="wrap">
+ <h2>قديش بدك تدفع؟</h2>
+ <p>اختار المبلغ وبتضوي العلب اللي على قده.</p>
+ <div class="chips" id="chips">
+  <button data-max="9999" aria-pressed="false">الكل</button>
+  <button data-max="100" aria-pressed="false">لحد <bdi class="n">100</bdi> ₪</button>
+  <button data-max="150" aria-pressed="true">لحد <bdi class="n">150</bdi> ₪</button>
+  <button data-max="250" aria-pressed="false">لحد <bdi class="n">250</bdi> ₪</button>
+  <button data-min="250" aria-pressed="false">أكثر من <bdi class="n">250</bdi> ₪</button>
+ </div>
+ <div class="occ"><span>عيد ميلاد</span><span>نجاح وتخرج</span><span>مولود جديد</span><span>خطوبة</span><span>شكر للمعلمة</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <h2>العلب الجاهزة</h2>
+ <div class="boxes" id="boxes">
+  <div class="box" data-p="85"><div class="art a1"><i></i></div><h3>علبة القهوة</h3><ul><li>قهوة محمصة</li><li>فنجان مزخرف</li><li>شوكولا</li></ul><div class="pr"><b class="n">85 ₪</b><span>الأكثر طلبا</span></div></div>
+  <div class="box" data-p="120"><div class="art a2"><i></i></div><h3>علبة عيد الميلاد</h3><ul><li>شمعة معطرة</li><li>كوب عليه الاسم</li><li>بالونة</li></ul><div class="pr"><b class="n">120 ₪</b></div></div>
+  <div class="box" data-p="145"><div class="art a3"><i></i></div><h3>علبة المولود</h3><ul><li>بطانية ناعمة</li><li>لعبة قماش</li><li>بطاقة باسم المولود</li></ul><div class="pr"><b class="n">145 ₪</b></div></div>
+  <div class="box" data-p="180"><div class="art a4"><i></i></div><h3>علبة النجاح</h3><ul><li>دفتر جلد</li><li>قلم محفور بالاسم</li><li>ورد مجفف</li></ul><div class="pr"><b class="n">180 ₪</b></div></div>
+  <div class="box" data-p="240"><div class="art a5"><i></i></div><h3>علبة الخطوبة</h3><ul><li>عطر صغير</li><li>شوكولا فاخرة</li><li>شموع وورد</li></ul><div class="pr"><b class="n">240 ₪</b></div></div>
+  <div class="box" data-p="320"><div class="art a6"><i></i></div><h3>علبة العيلة</h3><ul><li>صينية حلو</li><li>قهوة وشاي</li><li>تمر محشي</li></ul><div class="pr"><b class="n">320 ₪</b><span>للزيارات</span></div></div>
+ </div>
+ <div class="adds">
+  <div>بطاقة بخط اليد <b>مجانا</b></div>
+  <div>اسم محفور <b class="n">15 ₪</b></div>
+  <div>بالون هيليوم <b class="n">10 ₪</b></div>
+  <div>وردة طبيعية <b class="n">12 ₪</b></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="card">
+  <h2>انت اكتب الكلام، واحنا منكتبه بخط اليد</h2>
+  <p>ابعتلنا الجملة عالواتساب ومنحطها بالبطاقة جوا العلبة.</p>
+  <div class="note">مبروك النجاح، فخورين فيك كتير<small>من العيلة كلها</small></div>
+  <div class="surprise"><i></i>توصيل مفاجأة: ما منحكي مين باعتها إلا بعد ما يفتحها.</div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <h2>منوصلها لصاحبها</h2>
+ <div class="del">
+  <div><span>نابلس المدينة</span><b class="n">15 ₪</b></div>
+  <div><span>قرى نابلس</span><b class="n">25 ₪</b></div>
+  <div><span>رام الله والبيرة</span><b class="n">35 ₪</b></div>
+ </div>
+ <div class="fast">اطلب قبل الساعة <bdi class="n">2</bdi> الظهر، بتوصل بنفس اليوم.</div>
+ <div class="info">
+  <div><b>السبت للخميس</b><bdi class="n">10:00</bdi> لـ <bdi class="n">21:00</bdi></div>
+  <div><b>الجمعة</b><bdi class="n">14:00</bdi> لـ <bdi class="n">21:00</bdi></div>
+ </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+ <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P50"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z" fill="none" stroke="#04210F" stroke-width="2.6" stroke-linejoin="round"/></svg>اطلب هديتك عالواتساب</a>
+ <p>ابعت المبلغ والمناسبة والمنطقة، ومنرد عليك بالعلبة المناسبة.</p>
+</div></section>
+<footer>صفحة تجريبية من سهل. الاسم والأسعار للمثال فقط.</footer>
+
+<script>
+(function(){
+ var chips=document.querySelectorAll('#chips button'),boxes=document.querySelectorAll('#boxes .box');
+ function apply(b){
+  var max=+(b.dataset.max||99999),min=+(b.dataset.min||0);
+  chips.forEach(function(c){c.setAttribute('aria-pressed',c===b?'true':'false')});
+  boxes.forEach(function(x){var p=+x.dataset.p;x.classList.toggle('off',!(p<=max&&p>min))});
+ }
+ chips.forEach(function(c){c.addEventListener('click',function(){apply(c)})});
+ apply(document.querySelector('#chips [aria-pressed=true]'));
+})();
+</script>
+</body>
+</html>
