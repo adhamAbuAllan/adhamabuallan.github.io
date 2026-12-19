@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>زيت دار البدّ · مثال من سهل</title>
+<meta name="description" content="مثال من سهل: صفحة تجريبية لمعصرة زيت زيتون، كل تنكة عليها تاريخ القطف والعصر ونتيجة الفحص، والزبون بيحجز تنكته من الموسم قبل ما يخلص.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(../../../sahl-studio/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(../../../sahl-studio/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--olive:#26310F;--olive2:#3B4A1A;--leaf:#6E8B2E;--oil:#D9A92B;--oil2:#F3CE5B;--sand:#F6F0DC;--paper:#FCFAF1;--clay:#A9542C;--mute:#6B6A4E;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--olive);font-family:Plex,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+svg{display:block}
+.n{font-family:Inter,Plex,sans-serif;font-weight:800}
+bdi{white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.demo{background:var(--oil2);color:var(--olive);font-size:13px;font-weight:700;text-align:center;padding:6px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--olive);color:var(--sand)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px}
+.logo i{width:22px;height:30px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:linear-gradient(160deg,var(--oil2),var(--oil) 60%,#9C7414);display:block;transform:rotate(-14deg)}
+.logo small{font-size:13px;font-weight:500;opacity:.75;margin-inline-start:2px}
+.ask{background:var(--wa);color:#04210F;font-weight:700;font-size:15px;padding:8px 14px;border-radius:12px}
+
+.hero{background:radial-gradient(120% 80% at 85% 0%,#4C5E22 0%,var(--olive) 62%);color:var(--sand);padding:26px 0 30px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:-60px;bottom:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(243,206,91,.28),transparent 68%)}
+.season{display:inline-flex;align-items:center;gap:8px;background:rgba(246,240,220,.12);border:1px solid rgba(246,240,220,.25);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600}
+.season b{width:8px;height:8px;border-radius:50%;background:var(--oil2);box-shadow:0 0 0 4px rgba(243,206,91,.25)}
+.hero h1{font-size:33px;line-height:1.25;font-weight:700;margin:14px 0 10px}
+.hero h1 em{font-style:normal;color:var(--oil2)}
+.hero p{font-size:16px;opacity:.9;max-width:30em}
+.stock{margin-top:18px;background:var(--sand);color:var(--olive);border-radius:18px;padding:14px 16px;position:relative;z-index:1}
+.stock .row{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.stock .row span{font-size:15px}
+.stock .row .n{font-size:22px;color:var(--clay)}
+.bar{height:12px;border-radius:99px;background:#E4DCBF;margin:10px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--oil),var(--oil2));border-radius:99px}
+.stock small{font-size:13px;color:var(--mute)}
+
+h2{font-size:24px;font-weight:700;margin-bottom:4px}
+.lead{color:var(--mute);font-size:15px;margin-bottom:16px}
+section{padding:30px 0}
+
+.label{background:#fff;border:2px dashed #CDBF8E;border-radius:18px;padding:16px;position:relative}
+.label:before{content:"دفعة 07";position:absolute;top:-13px;right:16px;background:var(--clay);color:#fff;font-size:13px;font-weight:700;padding:2px 10px;border-radius:8px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.fact{background:var(--sand);border-radius:12px;padding:10px 12px}
+.fact span{display:block;font-size:13px;color:var(--mute)}
+.fact strong{font-size:18px}
+.fact .n{font-size:18px}
+.pure{display:flex;gap:10px;align-items:center;margin-top:12px;font-size:15px;font-weight:600}
+.pure i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--leaf);position:relative}
+.pure i:after{content:"";position:absolute;left:8px;top:5px;width:7px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+
+.items{display:grid;gap:12px}
+.item{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:12px 14px;box-shadow:0 1px 0 #E8E0C4,0 8px 20px -14px rgba(38,49,15,.4)}
+.pic{flex:none;width:64px;height:72px;border-radius:14px;background:var(--sand);position:relative;overflow:hidden}
+.tin:before{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:8px;border-radius:4px;background:linear-gradient(90deg,#B9B39A,#ECE7D2 45%,#A8A288)}
+.tin:after{content:"";position:absolute;left:22px;right:22px;top:30px;height:18px;border-radius:3px;background:var(--leaf)}
+.gal:before{content:"";position:absolute;left:18px;right:18px;top:18px;bottom:8px;border-radius:8px 8px 6px 6px;background:linear-gradient(180deg,#F7F2DF 0 22%,var(--oil2) 22%,var(--oil))}
+.gal:after{content:"";position:absolute;left:26px;width:12px;top:10px;height:10px;border-radius:3px;background:var(--olive2)}
+.btl:before{content:"";position:absolute;left:24px;right:24px;top:22px;bottom:8px;border-radius:8px;background:linear-gradient(90deg,#2E3A12,#56702A 50%,#2E3A12)}
+.btl:after{content:"";position:absolute;left:29px;width:6px;top:8px;height:16px;border-radius:2px;background:var(--clay)}
+.jar:before{content:"";position:absolute;left:12px;right:12px;top:20px;bottom:8px;border-radius:12px;background:radial-gradient(circle at 30% 40%,#7E9A3A 0 6px,transparent 7px),radial-gradient(circle at 62% 60%,#5D7426 0 6px,transparent 7px),radial-gradient(circle at 40% 78%,#7E9A3A 0 6px,transparent 7px),linear-gradient(#E6EFC9,#CAD9A0)}
+.jar:after{content:"";position:absolute;left:16px;right:16px;top:12px;height:10px;border-radius:4px;background:var(--clay)}
+.info{flex:1}
+.info h3{font-size:17px;font-weight:700}
+.info p{font-size:13px;color:var(--mute)}
+.price{text-align:left;font-size:13px;color:var(--mute)}
+.price .n{display:block;font-size:22px;color:var(--olive)}
+
+.gallery{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:120px 120px;gap:10px}
+.g{border-radius:18px;position:relative;overflow:hidden}
+.g1{grid-row:span 2;background:linear-gradient(180deg,#BFD4E4 0 40%,#9DB35A 40%,#6E8B2E)}
+.g1 i{position:absolute;bottom:18%;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#71883A,#34421A)}
+.g1 i:after{content:"";position:absolute;left:31px;top:60px;width:8px;height:40px;background:#5B4325;border-radius:3px}
+.g1 i:nth-child(1){right:14px}.g1 i:nth-child(2){right:92px;bottom:26%;transform:scale(.8)}
+.g2{background:radial-gradient(circle at 50% 120%,var(--oil2),var(--oil) 45%,#8A6511)}
+.g2:after{content:"";position:absolute;left:50%;top:24px;width:34px;height:46px;margin-left:-17px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:rgba(255,248,214,.9);transform:rotate(180deg)}
+.g3{background:var(--olive2)}
+.g3 i{position:absolute;width:26px;height:16px;border-radius:50%;background:#8BA645}
+.g3 i:nth-child(1){top:22px;right:20px;transform:rotate(-30deg)}.g3 i:nth-child(2){top:46px;right:52px;background:#2A2E15;transform:rotate(20deg)}.g3 i:nth-child(3){top:70px;right:26px;transform:rotate(10deg)}.g3 i:nth-child(4){top:36px;right:88px;background:#5E7A2A}.g3 i:nth-child(5){top:78px;right:84px;background:#2A2E15;transform:rotate(-20deg)}
+.cap{position:absolute;bottom:8px;right:10px;background:rgba(252,250,241,.92);color:var(--olive);font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px}
+
+.box{background:var(--sand);border-radius:18px;padding:16px}
+.box + .box{margin-top:12px}
+.box h3{font-size:17px;margin-bottom:8px}
+.line{display:flex;justify-content:space-between;font-size:15px;padding:6px 0;border-bottom:1px solid #E2D9B8}
+.line:last-child{border:0}
+.line b{font-weight:700}
+
+.cta{background:var(--olive);color:var(--sand);text-align:center;padding:28px 0 32px}
+.cta h2{margin-bottom:14px}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04210F;font-size:20px;font-weight:700;height:62px;border-radius:18px;box-shadow:0 6px 0 #179A48}
+.big svg{width:26px;height:26px}
+.cta p{font-size:14px;opacity:.85;margin-top:14px}
+footer{text-align:center;font-size:12px;color:var(--mute);padding:14px 16px 22px}
+</style>
+</head>
+<body>
+<header class="top" data-sticky><div class="demo">مثال من سهل · صفحة تجريبية</div><div class="wrap">
+ <div class="logo"><i></i>دار البدّ<small>زيت زيتون</small></div>
+ <a class="ask" href="https://adhamabuallan.github.io/sahl/wa/?c=P51">احجز تنكتك</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <span class="season"><b></b>موسم <bdi class="n">2026</bdi> · العصر شغال هسا</span>
+ <h1>زيت صافي من الشجرة <em>لبيتك</em>، وكل تنكة مكتوب عليها قصتها</h1>
+ <p>تاريخ القطف والعصر ونتيجة فحص الحموضة على كل دفعة، عشان تعرف شو بتشتري قبل ما تدفع.</p>
+ <div class="stock">
+  <div class="row"><span>تنكات الدفعة الجاي</span><span class="n"><bdi>23 / 60</bdi></span></div>
+  <div class="bar"><i></i></div>
+  <small>باقي 23 تنكة للحجز. احجز هسا وبتستلم بعد العصر.</small>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>بطاقة الدفعة</h2>
+ <p class="lead">هيك بتشوف كل دفعة قبل ما تحجز منها.</p>
+ <div class="label">
+  <div class="facts">
+   <div class="fact"><span>القطف</span><strong><bdi class="n">2/11</bdi></strong></div>
+   <div class="fact"><span>العصر</span><strong>نفس اليوم، عصر بارد</strong></div>
+   <div class="fact"><span>الحموضة</span><strong><bdi class="n">0.4%</bdi></strong></div>
+   <div class="fact"><span>الصنف</span><strong>نبالي بلدي</strong></div>
+  </div>
+  <div class="pure"><i></i>زيت أول عصرة، ما في خلط ولا زيت قديم</div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>الأسعار هالموسم</h2>
+ <p class="lead">كل الأحجام من نفس الدفعة.</p>
+ <div class="items">
+  <div class="item"><div class="pic tin"></div><div class="info"><h3>تنكة <bdi class="n">16</bdi> لتر</h3><p>مونة السنة للعيلة</p></div><div class="price"><bdi class="n">620</bdi>شيكل</div></div>
+  <div class="item"><div class="pic gal"></div><div class="info"><h3>جالون <bdi class="n">4</bdi> لتر</h3><p>للبيت الصغير</p></div><div class="price"><bdi class="n">170</bdi>شيكل</div></div>
+  <div class="item"><div class="pic btl"></div><div class="info"><h3>قنينة لتر زجاج</h3><p>هدية حلوة للمغتربين</p></div><div class="price"><bdi class="n">48</bdi>شيكل</div></div>
+  <div class="item"><div class="pic jar"></div><div class="info"><h3>زيتون مكبوس <bdi class="n">2</bdi> كيلو</h3><p>أخضر مرصوص أو أسود</p></div><div class="price"><bdi class="n">45</bdi>شيكل</div></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>من الكرم للمعصرة</h2>
+ <p class="lead">شوية من موسمنا.</p>
+ <div class="gallery">
+  <div class="g g1"><i></i><i></i><span class="cap">الكرم وقت القطف</span></div>
+  <div class="g g2"><span class="cap">أول عصرة</span></div>
+  <div class="g g3"><i></i><i></i><i></i><i></i><i></i><span class="cap">زيتون الكبيس</span></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="box">
+  <h3>التوصيل</h3>
+  <div class="line"><span>نابلس والقرى</span><b>مجانا</b></div>
+  <div class="line"><span>رام الله، جنين، طولكرم</span><b><bdi class="n">20</bdi> شيكل</b></div>
+  <div class="line"><span>الداخل</span><b><bdi class="n">40</bdi> شيكل</b></div>
+ </div>
+ <div class="box">
+  <h3>المعصرة</h3>
+  <div class="line"><span>السبت للخميس</span><b><bdi class="n">8</bdi> الصبح لـ <bdi class="n">6</bdi> المسا</b></div>
+  <div class="line"><span>بالموسم</span><b>كل يوم</b></div>
+ </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+ <h2>احجز تنكتك قبل ما تخلص الدفعة</h2>
+ <a class="big" href="https://adhamabuallan.github.io/sahl/wa/?c=P51"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z" fill="none" stroke="#04210F" stroke-width="2.6" stroke-linejoin="round"/></svg>احجز عالواتساب</a>
+ <p>ابعت الحجم والعدد ومنطقتك، ومنثبتلك الحجز برسالة.</p>
+</div></section>
+<footer>صفحة تجريبية من سهل. الاسم والأسعار للمثال فقط.</footer>
+</body>
+</html>

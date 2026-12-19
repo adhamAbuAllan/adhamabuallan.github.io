@@ -296,7 +296,9 @@
    "key": "oliveoil",
    "ar": "زيت زيتون",
    "brief": "olive oil producer: tins and prices, order the season",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-19",
+   "code": "P51"
   },
   {
    "key": "honey",
